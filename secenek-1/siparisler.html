@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Siparişler | Kesesan Üretim Yönetimi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ust">
+<a class="marka" href="index.html"><svg viewBox="0 0 26 26" aria-hidden="true"><polygon points="13,1.5 23,7.25 23,18.75 13,24.5 3,18.75 3,7.25" fill="none" stroke="#B8860B" stroke-width="2"/><circle cx="13" cy="13" r="4.6" fill="none" stroke="#F4F1EA" stroke-width="1.8"/></svg>Kesesan</a>
+<nav class="moduller" aria-label="Modüller"><a href="index.html">Ana ekran</a><a href="siparisler.html" aria-current="page">Siparişler</a><a href="planlama.html">Planlama</a><a href="is-emri.html">İş emri</a><a href="stok.html">Stok</a><a href="fason.html">Fason</a><a href="kalite.html">Kalite</a><a href="sevkiyat.html">Sevkiyat</a><a href="asistan.html">Asistan</a><a href="mobil.html">Tablet</a></nav>
+<div class="oturum"><span class="tarih">08.12.2026</span><span class="ad-soyad"><b>Ahmetcan Bey</b>, yönetim</span><span class="bas-harf" aria-hidden="true">A</span></div>
+</header>
+<div class="duzen">
+<main class="is-alani" id="icerik">
+<div class="baslik-satir">
+ <div><h1>Portal sipariş karşılaştırması</h1><p>Bugünkü liste dünküyle satır satır karşılaştırılır. Portal adedi açık (kalan) miktardır.</p></div>
+ <div class="eylemler"><button class="dugme ince" type="button">Sonucu Excel'e aktar</button><button class="dugme ana" type="button">Önizlemeyi onayla ve işle</button></div>
+</div>
+
+<section class="foy" aria-labelledby="h-yuk">
+ <div class="foy-bas"><h2 id="h-yuk">Bugünkü yüklemeler</h2><span class="ikincil">08.12.2026</span></div>
+ <div class="tablo-kutu"><table>
+  <thead><tr><th>Portal</th><th>Dosya</th><th>Yükleyen</th><th>Liste türü</th><th class="say">Satır</th><th class="say">Değişen</th><th></th></tr></thead>
+  <tbody>
+   <tr><td>Mercedes SAP</td><td class="mono nw">SAP_Lieferplan_0812.xlsx</td><td class="nw">Seda Yılmaz, 07:42</td><td>Tam liste</td><td class="say">6</td><td class="say">5</td><td><button class="dugme kucuk ince" type="button">Yeniden yükle</button></td></tr>
+   <tr><td>Daimler EDIWEB</td><td class="mono nw">EDIWEB_DELFOR_0812.csv</td><td class="nw">Seda Yılmaz, 07:48</td><td>Kısmi liste</td><td class="say">1</td><td class="say">1</td><td><button class="dugme kucuk ince" type="button">Yeniden yükle</button></td></tr>
+   <tr><td>MAN Türkiye</td><td class="mono nw">MAN_Abrufliste_KW50.xlsx</td><td class="nw">Seda Yılmaz, 07:55</td><td>Tam liste</td><td class="say">2</td><td class="say">1</td><td><button class="dugme kucuk ince" type="button">Yeniden yükle</button></td></tr>
+  </tbody></table></div>
+ <div class="foy-ic"><label for="dosya" class="ikincil" style="font-weight:400">Yeni liste: dosyayı buraya bırakın ya da seçin (xlsx, csv). Portal dosya biçiminden tanınır.</label><input id="dosya" type="file" accept=".xlsx,.csv"></div>
+</section>
+
+<section class="foy" aria-labelledby="h-kar">
+ <div class="foy-bas"><h2 id="h-kar">Dün ve bugün farkı</h2>
+  <div class="secim-satir" role="group" aria-label="Durum süzgeci">
+   <button type="button" aria-pressed="true" data-suz="hepsi">Tümü <span class="mono">9</span></button>
+   <button type="button" aria-pressed="false" data-suz="yeni">Yeni <span class="mono">1</span></button>
+   <button type="button" aria-pressed="false" data-suz="adet">Adet değişti <span class="mono">4</span></button>
+   <button type="button" aria-pressed="false" data-suz="termin">Termin kaydı <span class="mono">1</span></button>
+   <button type="button" aria-pressed="false" data-suz="iptal">İptal <span class="mono">1</span></button>
+   <button type="button" aria-pressed="false" data-suz="ayni">Değişmedi <span class="mono">2</span></button>
+  </div></div>
+ <div class="tablo-kutu"><table id="karsilastirma">
+  <thead><tr><th>Sipariş / satır</th><th>Parça</th><th class="say">Dün açık</th><th class="say">Bugün açık</th><th class="say">Sevk</th><th>Termin</th><th>Durum</th><th>Sevk mutabakatı</th><th>Fiyat</th></tr></thead>
+  <tbody>
+   <tr data-durum="adet" class="secili"><td class="mono nw">4500817231 / 10<br><span class="ikincil kucuk">Mercedes</span></td><td><span class="parca"><span class="no">A 941 990 12 01</span><span class="rev">Rev D</span><span class="adi">Bağlantı burcu</span></span></td><td class="say">4.000</td><td class="say">6.000</td><td class="say">-</td><td class="nw">15.12</td><td><span class="durum d-adet">Adet değişti</span></td><td class="ikincil">İrsaliye yok</td><td><span class="mono">0,82 €</span><br><span class="ikincil kucuk nw">≥ 5.000</span></td></tr>
+   <tr data-durum="termin"><td class="mono nw">4500817231 / 20<br><span class="ikincil kucuk">Mercedes</span></td><td><span class="parca"><span class="no">A 941 431 55 12</span><span class="rev">Rev C</span><span class="adi">Fren hattı bağlantısı</span></span></td><td class="say">5.000</td><td class="say">5.000</td><td class="say">-</td><td class="nw"><span class="ust-cizili">18.12</span> 23.12</td><td><span class="durum d-termin">Termin kaydı</span></td><td class="ikincil">İrsaliye yok</td><td><span class="mono">0,98 €</span></td></tr>
+   <tr data-durum="adet"><td class="mono nw">4500812290 / 10<br><span class="ikincil kucuk">Mercedes</span></td><td><span class="parca"><span class="no">A 941 220 08 14</span><span class="rev">Rev B</span><span class="adi">Hava valfi gövdesi</span></span></td><td class="say">2.400</td><td class="say">1.600</td><td class="say">800<br><span class="ikincil kucuk mono">İRS-2026-0874</span></td><td class="nw">10.12</td><td><span class="durum d-adet">Adet değişti</span></td><td><span class="durum d-ok">Eşleşti</span><br><span class="ikincil kucuk">Düşüş 800 = sevk 800</span></td><td><span class="mono">3,95 €</span></td></tr>
+   <tr data-durum="adet"><td class="mono nw">4500812290 / 30<br><span class="ikincil kucuk">Mercedes</span></td><td><span class="parca"><span class="no">A 960 421 03 77</span><span class="rev">Rev A</span><span class="adi">Mesafe pimi</span></span></td><td class="say">10.000</td><td class="say">7.000</td><td class="say">2.000<br><span class="ikincil kucuk mono">İRS-2026-0869</span></td><td class="nw">12.12</td><td><span class="durum d-adet">Adet değişti</span></td><td><span class="durum d-iptal">Gerçek azaltma 1.000</span><br><span class="ikincil kucuk">Düşüş 3.000, sevk 2.000</span></td><td><span class="mono">0,42 €</span></td></tr>
+   <tr data-durum="yeni"><td class="mono nw">4500819874 / 10<br><span class="ikincil kucuk">Mercedes</span></td><td><span class="parca"><span class="no">A 000 990 47 05</span><span class="rev">Rev A</span><span class="adi">Özel saplama M10</span></span></td><td class="say">-</td><td class="say">3.000</td><td class="say">-</td><td class="nw">05.01.2027</td><td><span class="durum d-yeni">Yeni</span></td><td class="ikincil">İrsaliye yok</td><td><span class="mono">1,74 €</span></td></tr>
+   <tr data-durum="adet" id="mutabakat"><td class="mono nw">5500234418 / 10<br><span class="ikincil kucuk">Daimler</span></td><td><span class="parca"><span class="no">A 470 140 22 60</span><span class="rev">Rev B</span><span class="adi">Hortum nipeli</span></span></td><td class="say">5.000</td><td class="say">4.500</td><td class="say">1.200<br><span class="ikincil kucuk mono">İRS-2026-0871</span></td><td class="nw">11.12</td><td><span class="durum d-adet">Adet değişti</span></td><td><span class="durum d-bekle">Mutabakat bekliyor</span><br><span class="ikincil kucuk">Düşüş 500, sevk 1.200</span></td><td><span class="mono">1,12 €</span></td></tr>
+   <tr data-durum="ayni"><td class="mono nw">KSN-MAN-000412<br><span class="ikincil kucuk">MAN, sistem kimliği</span></td><td><span class="parca"><span class="no">81.45101.0207</span><span class="rev">Rev 03</span><span class="adi">Rakor gövdesi</span></span></td><td class="say">2.500</td><td class="say">2.500</td><td class="say">-</td><td class="nw">14.12</td><td><span class="durum d-ayni">Değişmedi</span></td><td class="ikincil">İrsaliye yok</td><td><span class="mono">2,35 €</span></td></tr>
+   <tr data-durum="iptal"><td class="mono nw">KSN-MAN-000413<br><span class="ikincil kucuk">MAN, sistem kimliği</span></td><td><span class="parca"><span class="no">81.97701.0133</span><span class="rev">Rev 01</span><span class="adi">Sensör tutucu</span></span></td><td class="say">600</td><td class="say">0</td><td class="say">-</td><td class="nw">17.12</td><td><span class="durum d-iptal">İptal</span></td><td class="ikincil">İrsaliye yok</td><td><span class="mono">6,80 €</span></td></tr>
+   <tr data-durum="ayni"><td class="mono nw">4500817231 / 30<br><span class="ikincil kucuk">Mercedes</span></td><td><span class="parca"><span class="no">A 941 990 12 01</span><span class="rev">Rev D</span><span class="adi">Bağlantı burcu</span></span></td><td class="say">2.400</td><td class="say">2.400</td><td class="say">-</td><td class="nw">09.12</td><td><span class="durum d-ayni">Değişmedi</span></td><td class="ikincil">İrsaliye yok</td><td><span class="mono">0,86 €</span></td></tr>
+  </tbody></table></div>
+ <div class="foy-ic kucuk ikincil">Eşleşti: portal düşüşü sevkle aynı. Gerçek azaltma: düşüş sevkten fazla, fark müşteri azaltmasıdır. Mutabakat bekliyor: düşüş sevkten az, portal henüz güncellenmemiş olabilir; stok iki kez düşülmez.</div>
+</section>
+
+<div class="izgara">
+ <section class="foy s7" aria-labelledby="h-mut">
+  <div class="foy-bas"><h2 id="h-mut">Mutabakat bekleyen satır</h2><span class="durum d-bekle">Emre Demir'e atandı</span></div>
+  <div class="foy-ic">
+   <dl class="antet" style="--kol:4">
+    <div class="genis"><dt>Sipariş / satır</dt><dd>5500234418 / 10</dd></div>
+    <div class="genis ad"><dt>Parça</dt><dd>Hortum nipeli</dd></div>
+    <div><dt>Dün açık</dt><dd>5.000</dd></div>
+    <div><dt>Bugün açık</dt><dd>4.500</dd></div>
+    <div><dt>Sevk 07.12</dt><dd>1.200</dd></div>
+    <div class="uyari"><dt>Eşleşmeyen</dt><dd>700</dd></div>
+   </dl>
+   <p style="margin:14px 0 12px">Portal adedi 500 düştü, irsaliyede 1.200 gitti. Daimler'in EDIWEB'i sevki iki gün sonra işleyebiliyor. Kalan 700 adet açık siparişte tutuluyor; stoktan ve siparişten ikinci kez düşülmedi.</p>
+   <div class="eylemler"><button class="dugme ana" type="button">Yarınki listeyle yeniden karşılaştır</button><button class="dugme ince" type="button">Gerçek azaltma olarak işaretle</button></div>
+  </div>
+ </section>
+ <section class="foy s5" aria-labelledby="h-fiy">
+  <div class="foy-bas"><h2 id="h-fiy">Sözleşme fiyatı</h2><span class="ikincil mono">A 941 990 12 01</span></div>
+  <div class="tablo-kutu"><table>
+   <thead><tr><th>Miktar kademesi</th><th class="say">Birim fiyat</th><th>Geçerlilik</th></tr></thead>
+   <tbody>
+    <tr><td>1 - 4.999 adet</td><td class="say">0,86 €</td><td class="nw">01.07.2026 - 30.06.2027</td></tr>
+    <tr class="secili"><td>5.000 adet ve üstü</td><td class="say">0,82 €</td><td class="nw">01.07.2026 - 30.06.2027</td></tr>
+   </tbody></table></div>
+  <div class="foy-ic"><p class="kucuk" style="margin:0">Mercedes'te esas tarih sevk tarihidir. Yeni adet 6.000 olduğu için satır 0,82 € kademesine geçti. Fiyat bulunamazsa ya da iki fiyat çakışırsa satır satış sorumlusunun onayına düşer, sistem fiyat atamaz.</p></div>
+ </section>
+</div>
+</main>
+<aside class="baglam" aria-label="Bağlam"><h2>Müşteri</h2>
+<ul>
+<li><a href="#" aria-current="true">Tüm portallar <span class="sayi">9</span></a></li>
+<li><a href="#">Mercedes SAP <span class="sayi">6</span></a></li>
+<li><a href="#">Daimler EDIWEB <span class="sayi">1</span></a></li>
+<li><a href="#">MAN listesi <span class="sayi">2</span></a></li>
+<li><a href="#">E-postayla gelen <span class="sayi">0</span></a></li>
+</ul>
+<h2>Önceki yüklemeler</h2>
+<ul>
+<li><span>07.12 Pazartesi <span class="sayi">3 dosya</span></span></li>
+<li><span>05.12 Cumartesi <span class="sayi">2 dosya</span></span></li>
+<li><span>04.12 Cuma <span class="sayi">3 dosya</span></span></li>
+</ul>
+<div class="not"><p>Aynı dosya ikinci kez yüklenirse satır eklenmez; kontrol geçmişine "Değişiklik yok" diye yazılır.</p></div>
+</aside>
+<footer class="altbilgi">Ön tasarım · örnek veri · Webizmo</footer>
+</div>
+<details class="ekranlar"><summary>Ekranlar</summary><nav aria-label="Tüm ekranlar"><a href="index.html">Ana ekran</a><a href="siparisler.html" aria-current="page">Siparişler</a><a href="planlama.html">Planlama</a><a href="is-emri.html">İş emri</a><a href="stok.html">Stok</a><a href="fason.html">Fason</a><a href="kalite.html">Kalite</a><a href="sevkiyat.html">Sevkiyat</a><a href="asistan.html">Asistan</a><a href="mobil.html">Tablet</a><hr><a href="../index.html">Seçenekler rehberi</a></nav></details>
+<script>
+document.querySelectorAll('[data-suz]').forEach(function(b){b.addEventListener('click',function(){
+ document.querySelectorAll('[data-suz]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+ var s=b.dataset.suz;document.querySelectorAll('#karsilastirma tbody tr').forEach(function(r){r.hidden=!(s==='hepsi'||r.dataset.durum===s)});
+});});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Planlama | Kesesan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<nav class="nav" aria-label="Modüller">
+  <div class="marka"><b>Kesesan<span>Üretim</span></b><button class="daralt" id="daralt" type="button" aria-label="Menüyü daralt" aria-expanded="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button></div>
+  <ul class="menu"><li><a href="index.html" title="Ana ekran"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span>Ana ekran</span></a></li><li><a href="siparisler.html" title="Sipariş karşılaştırma"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12M4 6h1M4 12h1M4 18h1"/></svg><span>Sipariş karşılaştırma</span><b class=say>11</b></a></li><li><a href="planlama.html" aria-current="page" title="Planlama"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v16H3zM3 10h18M8 3v4M16 3v4M7 14h4M13 17h4"/></svg><span>Planlama</span></a></li><li><a href="is-emri.html" title="İş emirleri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg><span>İş emirleri</span></a></li><li><a href="stok.html" title="Stok ve depo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg><span>Stok ve depo</span></a></li><li><a href="fason.html" title="Fason ve satın alma"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg><span>Fason ve satın alma</span></a></li><li><a href="kalite.html" title="Kalite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12l2 2 4-4M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg><span>Kalite</span><b class=say>4</b></a></li><li><a href="sevkiyat.html" title="Sevkiyat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8M6.5 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17.5 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg><span>Sevkiyat</span></a></li><li><a href="asistan.html" title="Şirket asistanı"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4zM8 9h8M8 12h5"/></svg><span>Şirket asistanı</span></a></li><li><a href="mobil.html" title="Atölye tableti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6zM11 18h2"/></svg><span>Atölye tableti</span></a></li></ul>
+  <div class="nav-alt">Sürüm ön tasarım, 08.12.2026</div>
+</nav>
+<div class="ana">
+<header class="ust">
+  <label class="ara"><span class="sr">Ara</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM21 21l-5-5"/></svg><input id="ara" type="search" placeholder="Parça no, sipariş, lot ya da iş emri ara"><kbd>/</kbd></label>
+  <div class="ust-sag"><span>Salı, 08.12.2026</span><span class="kisi"><i>SY</i>Seda Yılmaz, planlama</span></div>
+</header>
+<div class="sekmeler" role="navigation" aria-label="Açık sekmeler"><a class="sekme" href="index.html">Ana ekran<span class="kapat" aria-hidden="true">×</span></a><a class="sekme aktif" href="planlama.html" aria-current="page">Planlama<span class="kapat" aria-hidden="true">×</span></a><a class="sekme" href="is-emri.html">İE-2026-1186 taslak<span class="kapat" aria-hidden="true">×</span></a><span class="sekme-ekle">Ctrl+Tık ile yeni sekmede aç</span></div>
+<main class="calisma">
+
+<div class="baslik-satiri">
+  <div><h1>Net ihtiyaç ve makine planı</h1>
+  <p>Net ihtiyaç = açık sipariş − (mamul + yarı mamul + fasondaki + devam eden üretim). Blokeli ve başka siparişe ayrılmış stok sayılmaz. Plan otomatik değişmez; taslak iş emirleri sizin onayınızla açılır.</p></div>
+  <div class="eylemler"><button class="btn excel" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 10h16M4 15h16M10 4v16"/></svg>Excel’e aktar<kbd>Ctrl+E</kbd></button><button class="btn onay" type="button">Seçilen 4 iş emrini onayla</button></div>
+</div>
+
+<section class="blok mb">
+ <header><h2>Net ihtiyaç</h2><span class="sayac">Hesap 08:05, portal yüklemesinden sonra</span>
+  <div class="filtre" data-tablo="net-tablo" role="group" aria-label="Filtre" style="margin-left:auto"><button type="button" data-f="hepsi" aria-pressed="true">Tümü <b>8</b></button><button type="button" data-f="eksik" aria-pressed="false"><span class="nokta" style="--c:var(--kir)"></span>Eksik ya da uyarılı <b>4</b></button></div></header>
+ <div class="tablo-kutu"><table id="net-tablo">
+  <thead><tr><th class="cb"><input type="checkbox" aria-label="Tümünü seç"></th><th>Parça no</th><th>Parça</th><th class="sag">Açık sipariş</th><th class="sag">Mamul</th><th class="sag">Yarı mamul</th><th class="sag">Fasonda</th><th class="sag">Devam eden</th><th class="sag">Net ihtiyaç</th><th>Hammadde</th><th class="sag">Gerekli</th><th class="sag">Serbest stok</th><th>Durum</th></tr></thead>
+  <tbody><tr data-d="kir" data-e="eksik"><td class="cb"><input type="checkbox" aria-label="Seç"></td><td class="no">A 941 990 12 01</td><td>Bağlantı burcu</td><td class="sag">8.700</td><td class="sag">1.250</td><td class="sag">0</td><td class="sag">900</td><td class="sag">4.000</td><td class="sag"><b>2.550</b></td><td>CuZn39Pb3 Ø22</td><td class="sag">270 kg</td><td class="sag">43 kg</td><td><span class="fark kir"><b>227 kg eksik</b></span><small class="ikincil"> 435 kg giriş kalitede</small></td></tr><tr data-d="yes" data-e="ok"><td class="cb"><input type="checkbox" aria-label="Seç" checked></td><td class="no">A 941 220 08 14</td><td>Hava valfi gövdesi</td><td class="sag">2.400</td><td class="sag">300</td><td class="sag">200</td><td class="sag">0</td><td class="sag">0</td><td class="sag"><b>1.900</b></td><td>AlCuMgPb Ø35</td><td class="sag">255 kg</td><td class="sag">411 kg</td><td><span class="rozet r-yes">Yeterli</span></td></tr><tr data-d="yes" data-e="ok"><td class="cb"><input type="checkbox" aria-label="Seç" checked></td><td class="no">A 960 421 03 77</td><td>Mesafe pimi</td><td class="sag">3.800</td><td class="sag">2.100</td><td class="sag">0</td><td class="sag">0</td><td class="sag">1.200</td><td class="sag"><b>500</b></td><td>11SMnPb30 Ø16</td><td class="sag">30 kg</td><td class="sag">640 kg</td><td><span class="rozet r-yes">Yeterli</span></td></tr><tr data-d="kir" data-e="eksik"><td class="cb"><input type="checkbox" aria-label="Seç"></td><td class="no">81.45101.0207</td><td>Rakor gövdesi</td><td class="sag">2.100</td><td class="sag">400</td><td class="sag">0</td><td class="sag">350</td><td class="sag">0</td><td class="sag"><b>1.350</b></td><td>CuZn39Pb3 SW24</td><td class="sag">200 kg</td><td class="sag">0 kg</td><td><span class="fark kir"><b>200 kg eksik</b></span><small class="ikincil"> SAS-2026-0418, 11.12</small></td></tr><tr data-d="yes" data-e="ok"><td class="cb"><input type="checkbox" aria-label="Seç" checked></td><td class="no">81.97701.0133</td><td>Sensör tutucu</td><td class="sag">1.000</td><td class="sag">120</td><td class="sag">0</td><td class="sag">0</td><td class="sag">600</td><td class="sag"><b>280</b></td><td>1.4305 Ø20</td><td class="sag">30 kg</td><td class="sag">97 kg</td><td><span class="rozet r-lac">Müşteri malı</span></td></tr><tr data-d="kir" data-e="eksik"><td class="cb"><input type="checkbox" aria-label="Seç"></td><td class="no">A 470 140 22 60</td><td>Hortum nipeli</td><td class="sag">3.300</td><td class="sag">700</td><td class="sag">0</td><td class="sag">0</td><td class="sag">1.500</td><td class="sag"><b>1.100</b></td><td>AlMgSi1 Ø25</td><td class="sag">48 kg</td><td class="sag">35 kg</td><td><span class="fark kir"><b>13 kg eksik</b></span></td></tr><tr data-d="yes" data-e="ok"><td class="cb"><input type="checkbox" aria-label="Seç" checked></td><td class="no">A 941 431 55 12</td><td>Fren hattı bağlantısı</td><td class="sag">4.000</td><td class="sag">0</td><td class="sag">0</td><td class="sag">0</td><td class="sag">0</td><td class="sag"><b>4.000</b></td><td>CuZn39Pb3 Ø18</td><td class="sag">233 kg</td><td class="sag">520 kg</td><td><span class="rozet r-yes">Yeterli</span></td></tr><tr data-d="kir" data-e="eksik"><td class="cb"><input type="checkbox" aria-label="Seç" disabled></td><td class="no">A 000 990 47 05</td><td>Özel saplama M10</td><td class="sag">0</td><td class="sag">0</td><td class="sag">0</td><td class="sag">0</td><td class="sag">320</td><td class="sag"><b>0</b></td><td>42CrMo4 Ø12</td><td class="sag">–</td><td class="sag">–</td><td><span class="rozet r-kir">Sipariş iptal, 320 fazla</span></td></tr></tbody></table></div>
+</section>
+
+<div class="izgara iki">
+ <section class="blok">
+  <header><h2>Makine yükü, 08–15 Aralık</h2><span class="sayac">Pazar kapalı</span><div class="eylemler"><span class="ipucu klavye"><span>Bloğu sürükleyip başka makineye ya da güne bırakın</span></span></div></header>
+  <div class="tablo-kutu"><div class="kapasite"><div class="kap-satir bas"><div>Makine</div><div>Sal 08.12</div><div>Çar 09.12</div><div>Per 10.12</div><div>Cum 11.12</div><div>Cmt 12.12</div><div>Pzt 14.12</div><div>Sal 15.12</div><div style="justify-content:flex-end">Yük</div></div><div class="kap-satir"><div class="mak" style="grid-column:1;grid-row:1"><b>CNC-01</b><small>Doosan Puma 2600</small></div><div class="is " style="grid-column:2/4;grid-row:1" title="İE-1171 Hava valfi, 1.200 adet, kalan 440" draggable="true">İE-1171 Hava valfi<small>1.200 adet, kalan 440</small></div><div class="is taslak" style="grid-column:4/9;grid-row:1" title="İE-1185 Hava valfi, 1.900 adet, taslak" draggable="true">İE-1185 Hava valfi<small>1.900 adet, taslak</small></div><div class="yk" style="grid-column:9;grid-row:1">%92</div></div><div class="kap-satir"><div class="mak" style="grid-column:1;grid-row:1"><b>CNC-02</b><small>Doosan Puma 2100</small></div><div class="is " style="grid-column:2/3;grid-row:1" title="İE-1174 Sensör tutucu, bitiyor" draggable="true">İE-1174 Sensör tutucu<small>bitiyor</small></div><div class="is bakim" style="grid-column:3/4;grid-row:1" title="Bakım, Hakan Usta" draggable="false">Bakım<small>Hakan Usta</small></div><div class="is " style="grid-column:4/7;grid-row:1" title="İE-1182 Sensör tutucu, 600 adet" draggable="true">İE-1182 Sensör tutucu<small>600 adet</small></div><div class="yk" style="grid-column:9;grid-row:1">%71</div></div><div class="kap-satir"><div class="mak" style="grid-column:1;grid-row:1"><b>CNC-03</b><small>Doosan Lynx 2100</small></div><div class="is " style="grid-column:2/5;grid-row:1" title="İE-1178 Bağlantı burcu, 4.000 adet, %85" draggable="true">İE-1178 Bağlantı burcu<small>4.000 adet, %85</small></div><div class="is uyari" style="grid-column:6/9;grid-row:1" title="İE-1186 Bağlantı burcu, 2.550, hammadde eksik" draggable="true">İE-1186 Bağlantı burcu<small>2.550, hammadde eksik</small></div><div class="yk" style="grid-column:9;grid-row:1">%86</div></div><div class="kap-satir"><div class="mak" style="grid-column:1;grid-row:1"><b>CNC-04</b><small>Doosan Lynx 2100</small></div><div class="is gec" style="grid-column:2/6;grid-row:1" title="İE-1181 Rakor gövdesi, 1 gün gecikti, malzeme yok" draggable="true">İE-1181 Rakor gövdesi<small>1 gün gecikti, malzeme yok</small></div><div class="yk" style="grid-column:9;grid-row:1">%104</div></div><div class="kap-satir"><div class="mak" style="grid-column:1;grid-row:1"><b>CNC-05</b><small>Doosan Lynx 220</small></div><div class="is iptal" style="grid-column:2/4;grid-row:1" title="İE-1183 Saplama M10, sipariş iptal, durdur?" draggable="true">İE-1183 Saplama M10<small>sipariş iptal, durdur?</small></div><div class="is uyari" style="grid-column:5/9;grid-row:1" title="İE-1187 Rakor gövdesi, 1.350, SW24 bekliyor" draggable="true">İE-1187 Rakor gövdesi<small>1.350, SW24 bekliyor</small></div><div class="yk" style="grid-column:9;grid-row:1">%58</div></div><div class="kap-satir"><div class="mak" style="grid-column:1;grid-row:1"><b>CNC-06</b><small>Doosan Puma 2100</small></div><div class="is " style="grid-column:2/5;grid-row:1" title="İE-1184 Hortum nipeli, ilk parça bekliyor" draggable="true">İE-1184 Hortum nipeli<small>ilk parça bekliyor</small></div><div class="is taslak" style="grid-column:5/7;grid-row:1" title="İE-1190 Hortum nipeli, 1.100, taslak" draggable="true">İE-1190 Hortum nipeli<small>1.100, taslak</small></div><div class="yk" style="grid-column:9;grid-row:1">%64</div></div><div class="kap-satir"><div class="mak" style="grid-column:1;grid-row:1"><b>TRN-01</b><small>Citizen L20</small></div><div class="is " style="grid-column:2/4;grid-row:1" title="İE-1180 Mesafe pimi, 1.200 adet" draggable="true">İE-1180 Mesafe pimi<small>1.200 adet</small></div><div class="is taslak" style="grid-column:4/5;grid-row:1" title="İE-1188 Mesafe pimi, 500, taslak" draggable="true">İE-1188 Mesafe pimi<small>500, taslak</small></div><div class="yk" style="grid-column:9;grid-row:1">%54</div></div><div class="kap-satir"><div class="mak" style="grid-column:1;grid-row:1"><b>TRN-02</b><small>Citizen L20</small></div><div class="is " style="grid-column:2/3;grid-row:1" title="İE-1172 Fren hattı, bitiyor" draggable="true">İE-1172 Fren hattı<small>bitiyor</small></div><div class="is taslak" style="grid-column:3/8;grid-row:1" title="İE-1189 Fren hattı, 4.000, taslak" draggable="true">İE-1189 Fren hattı<small>4.000, taslak</small></div><div class="yk" style="grid-column:9;grid-row:1">%78</div></div><div class="kap-satir"><div class="mak" style="grid-column:1;grid-row:1"><b>TRN-03</b><small>Citizen L32</small></div><div class="is bos" style="grid-column:3/9;grid-row:1" title="Boş kapasite, 6 gün" draggable="false">Boş kapasite<small>6 gün</small></div><div class="yk" style="grid-column:9;grid-row:1">%8</div></div><div class="kap-satir"><div class="mak" style="grid-column:1;grid-row:1"><b>FRZ-01</b><small>Doosan DNM 4500</small></div><div class="is " style="grid-column:2/4;grid-row:1" title="İE-1179 Hava valfi frezesi, 1.200 adet" draggable="true">İE-1179 Hava valfi frezesi<small>1.200 adet</small></div><div class="is taslak" style="grid-column:5/7;grid-row:1" title="İE-1185 freze, 1.900, taslak" draggable="true">İE-1185 freze<small>1.900, taslak</small></div><div class="yk" style="grid-column:9;grid-row:1">%61</div></div></div></div>
+  <div class="arac ipucu"><span><i class="is" style="display:inline-block;margin:0;width:22px;height:12px"></i> Onaylı</span><span><i class="is taslak" style="display:inline-block;margin:0;width:22px;height:12px"></i> Taslak, onay bekliyor</span><span><i class="is uyari" style="display:inline-block;margin:0;width:22px;height:12px"></i> Hammadde eksik</span><span><i class="is gec" style="display:inline-block;margin:0;width:22px;height:12px"></i> Gecikmede</span><span><i class="is iptal" style="display:inline-block;margin:0;width:22px;height:12px"></i> Siparişi iptal</span></div>
+ </section>
+
+ <div class="izgara">
+  <section class="blok">
+   <header><h2>Eksik hammadde</h2><div class="eylemler"><a class="btn birincil" href="fason.html">Satın alma talebi aç</a></div></header>
+   <div class="tablo-kutu"><table>
+    <thead><tr><th>Malzeme</th><th class="sag">Eksik</th><th>Durum</th></tr></thead>
+    <tbody>
+     <tr data-d="kir"><td>CuZn39Pb3 altıgen SW24<br><small class="ikincil">İE-1181, İE-1187</small></td><td class="sag">200 kg</td><td>Erbakır, 11.12 termin</td></tr>
+     <tr data-d="kir"><td>CuZn39Pb3 Ø22<br><small class="ikincil">İE-1186</small></td><td class="sag">227 kg</td><td>435 kg giriş kalitede, L-2612-0012</td></tr>
+     <tr data-d="kir"><td>AlMgSi1 Ø25<br><small class="ikincil">İE-1190</small></td><td class="sag">13 kg</td><td>Kalkan Alüminyum, talep</td></tr>
+    </tbody></table></div>
+  </section>
+
+  <section class="blok">
+   <header><h2>Planlama onayı</h2><span class="sayac">Seda Yılmaz</span></header>
+   <ul class="liste">
+    <li><div><b class="no">İE-2026-1185</b> Hava valfi gövdesi, 1.900<small>CNC-01 ve FRZ-01, 10.12 başlar</small></div><input type="checkbox" checked aria-label="Onaya al"></li>
+    <li><div><b class="no">İE-2026-1188</b> Mesafe pimi, 500<small>TRN-01, 10.12</small></div><input type="checkbox" checked aria-label="Onaya al"></li>
+    <li><div><b class="no">İE-2026-1189</b> Fren hattı bağlantısı, 4.000<small>TRN-02, 09.12</small></div><input type="checkbox" checked aria-label="Onaya al"></li>
+    <li><div><b class="no">İE-2026-1190</b> Hortum nipeli, 1.100<small>CNC-06; 13 kg hammadde eksik</small></div><input type="checkbox" checked aria-label="Onaya al"></li>
+    <li><div><b class="no">İE-2026-1186</b> Bağlantı burcu, 2.550<small>Hammadde eksik. Asistan TRN-03 öneriyor, <a href="asistan.html">öneriyi gör</a></small></div><input type="checkbox" aria-label="Onaya al"></li>
+   </ul>
+  </section>
+
+  <section class="blok">
+   <header><h2>Sipariş azaldı, karar gerekiyor</h2></header>
+   <div class="ic"><div class="not kir"><b class="no">İE-2026-1181</b> Rakor gövdesi: MAN siparişi 300 azaldı, 1.440 adet yapıldı. Plan 2.000’den 1.700’e inebilir; fason ve satın alma uyarıldı.</div>
+   <div class="eylemler" style="margin-top:10px"><button class="btn" type="button">Planı 1.700’e indir</button><button class="btn" type="button">Stok için devam et</button></div></div>
+  </section>
+ </div>
+</div>
+
+</main>
+<footer class="alt-bilgi">Ön tasarım · örnek veri · Webizmo</footer>
+</div>
+</div>
+<div class="ekranlar" id="ekranlar"><ul id="ekran-listesi"><li><a href="index.html">Ana ekran</a></li><li><a href="siparisler.html">Sipariş karşılaştırma</a></li><li><a href="planlama.html" aria-current="page">Planlama</a></li><li><a href="is-emri.html">İş emirleri</a></li><li><a href="stok.html">Stok ve depo</a></li><li><a href="fason.html">Fason ve satın alma</a></li><li><a href="kalite.html">Kalite</a></li><li><a href="sevkiyat.html">Sevkiyat</a></li><li><a href="asistan.html">Şirket asistanı</a></li><li><a href="mobil.html">Atölye tableti</a></li><li class="ayir"><a href="../index.html">Rehber: üç seçenek</a></li></ul><button type="button" aria-expanded="false" aria-controls="ekran-listesi">Ekranlar</button></div>
+<script>
+(function(){
+  var app=document.querySelector('.app');
+  try{ if(app && localStorage.getItem('kesesan-menu')==='dar') app.classList.add('dar'); }catch(e){}
+  var d=document.getElementById('daralt');
+  if(d) d.addEventListener('click',function(){ app.classList.toggle('dar'); var dar=app.classList.contains('dar');
+    d.setAttribute('aria-expanded', dar?'false':'true'); try{localStorage.setItem('kesesan-menu', dar?'dar':'genis');}catch(e){} });
+  var ek=document.getElementById('ekranlar');
+  if(ek){ var b=ek.querySelector('button'); b.addEventListener('click',function(){ var a=ek.classList.toggle('acik'); b.setAttribute('aria-expanded',a); }); }
+  document.addEventListener('keydown',function(e){
+    var t=e.target.tagName;
+    if(e.key==='/' && t!=='INPUT' && t!=='TEXTAREA'){ var a=document.getElementById('ara'); if(a){e.preventDefault(); a.focus();} }
+    if(e.key==='Escape'){ if(ek) ek.classList.remove('acik'); document.querySelectorAll('.acilir.acik').forEach(function(x){x.classList.remove('acik');});
+      var dz=document.querySelector('.duzen[data-panel]'); if(dz && t!=='INPUT') dz.classList.add('kapali'); }
+  });
+  /* durum filtresi */
+  document.querySelectorAll('.filtre[data-tablo]').forEach(function(f){
+    var tb=document.getElementById(f.dataset.tablo);
+    f.addEventListener('click',function(e){ var btn=e.target.closest('button'); if(!btn) return;
+      f.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false');}); btn.setAttribute('aria-pressed','true');
+      var v=btn.dataset.f; tb.querySelectorAll('tbody tr').forEach(function(r){
+        var ds=(r.dataset.d||'')+' '+(r.dataset.e||''); r.classList.toggle('gizli', v!=='hepsi' && ds.split(' ').indexOf(v)<0); }); });
+  });
+  /* açılır pencereler, sütun seçici */
+  document.querySelectorAll('.acilir>button').forEach(function(b){ b.addEventListener('click',function(e){ e.stopPropagation(); var p=b.parentNode; var a=p.classList.toggle('acik'); b.setAttribute('aria-expanded',a); }); });
+  document.addEventListener('click',function(e){ if(!e.target.closest('.acilir')) document.querySelectorAll('.acilir.acik').forEach(function(x){x.classList.remove('acik');}); if(ek && !e.target.closest('#ekranlar')) ek.classList.remove('acik'); });
+  document.querySelectorAll('.sutun-sec input[data-col]').forEach(function(c){ c.addEventListener('change',function(){
+    var tb=document.getElementById(c.closest('.sutun-sec').dataset.tablo), n=+c.dataset.col;
+    tb.querySelectorAll('tr').forEach(function(r){ var h=r.children[n]; if(h) h.classList.toggle('gizli',!c.checked); }); }); });
+  /* toplu seçim */
+  document.querySelectorAll('table[data-toplu]').forEach(function(tb){
+    var bar=document.getElementById(tb.dataset.toplu), say=bar.querySelector('[data-say]'), hepsi=tb.querySelector('thead input');
+    function yenile(){ var n=tb.querySelectorAll('tbody tr:not(.gizli) input:checked').length; say.textContent=n; bar.classList.toggle('acik',n>0); }
+    tb.addEventListener('change',function(e){ if(e.target===hepsi){ tb.querySelectorAll('tbody tr:not(.gizli) input[type=checkbox]').forEach(function(c){c.checked=hepsi.checked;}); } yenile(); });
+    tb.addEventListener('click',function(e){ if(e.target.matches('input')) e.stopPropagation(); });
+  });
+  /* satırdan ayrıntı paneli */
+  document.querySelectorAll('table.secilebilir').forEach(function(tb){
+    var dz=tb.closest('.duzen'), hedef=document.getElementById(tb.dataset.panel);
+    function ac(r){ tb.querySelectorAll('tr.secili').forEach(function(x){x.classList.remove('secili');}); r.classList.add('secili');
+      var tpl=document.getElementById('d-'+r.dataset.k); if(hedef){ if(tpl){ hedef.innerHTML=tpl.innerHTML; } else { var th=tb.querySelectorAll('thead th'), h='<section><h3>Satır bilgisi</h3><dl class="kv">';
+        Array.prototype.forEach.call(r.children,function(td,i){ if(td.classList.contains('cb')||!th[i]) return; h+='<dt>'+th[i].textContent+'</dt><dd>'+td.innerHTML+'</dd>'; });
+        hedef.innerHTML=h+'</dl></section><section><div class="eylemler"><button class="btn" type="button">Düzenle <kbd>F2</kbd></button><button class="btn" type="button">Geçmişi göster</button></div></section>'; } } if(dz) dz.classList.remove('kapali'); }
+    tb.querySelectorAll('tbody tr').forEach(function(r){ r.tabIndex=0;
+      r.addEventListener('click',function(e){ if(e.target.closest('a,input,button')) return; ac(r); });
+      r.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key==='F2'){ e.preventDefault(); ac(r);} }); });
+  });
+  document.querySelectorAll('[data-panel-kapat]').forEach(function(b){ b.addEventListener('click',function(){ b.closest('.duzen').classList.add('kapali'); }); });
+})();
+</script>
+
+</body>
+</html>

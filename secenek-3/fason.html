@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fason ve satın alma, Kesesan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ust">
+  <div class="ust-sira">
+    <a class="marka" href="index.html" aria-label="Kesesan ana ekran"><i aria-hidden="true"></i>Kesesan</a>
+    <nav class="yan" aria-label="Diğer ekranlar"><a href="index.html">Ana ekran</a><a href="stok.html">Stok</a><a href="asistan.html">Asistan</a><a href="mobil.html">Atölye ekranları</a></nav>
+    <div class="kim"><b>Ahmetcan Bey</b><span class="uzun">, yönetim</span><br><span class="n">08.12.2026 Salı 09:42</span></div>
+  </div>
+  <div class="akis-kutu"><nav class="akis" aria-label="Üretim akışı"><a class="adim dikkat" href="siparisler.html"><span class="ust-sat"><span class="ad">Sipariş</span><span class="say">14</span></span><span class="alt">bugün değişen</span></a><a class="adim dikkat" href="planlama.html"><span class="ust-sat"><span class="ad">Planlama</span><span class="say">6</span></span><span class="alt">onay bekliyor</span></a><a class="adim dur" href="is-emri.html"><span class="ust-sat"><span class="ad">Üretim</span><span class="say">11</span></span><span class="alt">açık iş emri, 1 gecikme</span></a><a class="adim " href="fason.html" aria-current="page"><span class="ust-sat"><span class="ad">Fason</span><span class="say">9</span></span><span class="alt">lot dışarıda</span></a><a class="adim dikkat" href="kalite.html"><span class="ust-sat"><span class="ad">Kalite</span><span class="say">5</span></span><span class="alt">kontrol bekliyor</span></a><a class="adim " href="sevkiyat.html"><span class="ust-sat"><span class="ad">Sevkiyat</span><span class="say">7</span></span><span class="alt">bugün sevk önerisi</span></a></nav></div>
+</header>
+<main id="icerik">
+<div class="sayfa-bas">
+  <div>
+    <h1>Fason ve satın alma</h1>
+    <p>Her fason gönderiminde gönderilen adet, sağlam dönen, uygunsuz dönen ve fasoncuda kalanın toplamına eşittir. Fason bedeli iş emrinin maliyetine yazılır.</p>
+  </div>
+  <div class="eylemler">
+    <button class="dugme" type="button">Fason dönüşü kaydet</button>
+    <button class="dugme ana" type="button">Fason irsaliyesi kes</button>
+  </div>
+</div>
+
+<section class="panel">
+  <div class="panel-bas"><h2>K0 → K1 kaplama akışı</h2><span class="soluk">81.45101.0207 Rakor gövdesi, lot L-2611-0392</span></div>
+  <ol class="rota" style="--adet:5">
+    <li class="tamam"><b>K0 üretildi</b><span class="soluk">1.200 ad, 30.11</span></li>
+    <li class="tamam"><b>Fason irsaliyesi</b><span class="soluk">FI-2026-0211, 01.12</span></li>
+    <li class="simdi"><b>Yıldız Kaplama</b><span class="soluk">çinko-nikel, dönüş 10.12</span></li>
+    <li><b>K1 kalite deposu</b><span class="soluk">dönen adet kadar op. kapanır</span></li>
+    <li><b>Final kontrol, merkez depo</b><span class="soluk">sevk 11.12</span></li>
+  </ol>
+  <p class="soluk bosluk" style="font-size:13px">K0 ve K1 kodları parça kartında önceden tanımlıdır; sistem yeni kod türetmez. İE-2026-1178'in 640 adedi bir sonraki gönderimde, 09.12.</p>
+</section>
+
+<section class="panel bosluk">
+  <div class="panel-bas"><h2>Fasoncuda bekleyen</h2><span class="soluk">9 lot, 3 fasoncu</span></div>
+  <div class="tablo-kutu">
+    <table>
+      <thead><tr><th>Fasoncu</th><th>İşlem</th><th>Parça / lot</th><th class="n">Gönderilen</th><th class="n">Sağlam dönen</th><th class="n">Uygunsuz</th><th class="n">Fasoncuda</th><th>Termin</th><th class="n">Bedel</th></tr></thead>
+      <tbody>
+        <tr><td>Yıldız Kaplama</td><td>Çinko-nikel, K0 → K1</td><td>81.45101.0207<span class="parca">L-2611-0392</span></td><td class="n">1.200</td><td class="n">0</td><td class="n">0</td><td class="n">1.200</td><td class="n">10.12.2026</td><td class="n">0,18 € / ad</td></tr>
+        <tr class="hata"><td>Bilgin Isıl İşlem</td><td>Islah, 28–32 HRC</td><td>A 000 990 47 05<span class="parca">L-2611-0377</span></td><td class="n">1.500</td><td class="n">0</td><td class="n">0</td><td class="n kirmizi">1.500</td><td class="n kirmizi">06.12.2026</td><td class="n">14 TL / kg</td></tr>
+        <tr><td>Özdemir Taşlama</td><td>Punta taşlama</td><td>A 960 421 03 77<span class="parca">L-2612-0012</span></td><td class="n">6.000</td><td class="n">1.960</td><td class="n">40</td><td class="n">4.000</td><td class="n">11.12.2026</td><td class="n">0,06 € / ad</td></tr>
+        <tr><td>Yıldız Kaplama</td><td>Çinko-nikel, K0 → K1</td><td>81.97701.0133<span class="parca">L-2611-0350</span></td><td class="n">500</td><td class="n">480</td><td class="n">12</td><td class="n">8</td><td class="n">04.12.2026</td><td class="n">0,22 € / ad</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="uyari k bosluk"><div><strong>Bilgin Isıl İşlem 2 gün gecikti</strong><span class="soluk">1.500 saplama 29.12 sevkini etkilemiyor, ancak +600 adet ek sipariş için ikinci parti 15.12'de gitmeli.</span></div></div>
+</section>
+
+<section class="panel bosluk">
+  <div class="panel-bas"><h2>Satın alma siparişleri</h2><span class="soluk">mal kabulde lot ve sertifika istenir</span></div>
+  <div class="tablo-kutu">
+    <table>
+      <thead><tr><th>Sipariş</th><th>Tedarikçi</th><th>Malzeme</th><th class="n">Miktar</th><th class="n">Birim fiyat</th><th>Termin</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr class="vurgu"><td class="kod">SA-2026-0388</td><td>Sarbak Metal</td><td>CuZn39Pb3 Ø18, 3 m</td><td class="n">400 kg</td><td class="n">298 TL / kg</td><td class="n">10.12.2026</td><td><span class="d s">129 kg eksikliği kapatır</span></td></tr>
+        <tr><td class="kod">SA-2026-0391</td><td>Kalkan Alüminyum</td><td>AlCuMgPb Ø35, 3 m</td><td class="n">250 kg</td><td class="n">7,10 € / kg</td><td class="n">15.12.2026</td><td><span class="d m">Onaylandı</span></td></tr>
+        <tr><td class="kod">SA-2026-0393</td><td>Erbakır</td><td>1.4305 Ø20, 3 m</td><td class="n">60 kg</td><td class="n">teklif bekleniyor</td><td class="n">–</td><td><span class="d s">Taslak, planlamadan</span></td></tr>
+        <tr><td class="kod">SA-2026-0379</td><td>Sarbak Metal</td><td>CuZn39Pb3 SW24 altıgen</td><td class="n">300 kg</td><td class="n">305 TL / kg</td><td class="n">04.12.2026</td><td><span class="d y">Teslim alındı, L-2612-0021</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+<footer class="alt-bilgi">Ön tasarım · örnek veri · Webizmo</footer>
+<nav class="sekme-cubugu" aria-label="Tablet menüsü"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Ana ekran</a><a href="stok.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>Stok</a><a class="eylem" href="mobil.html#adet">Adet gir</a><a href="asistan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Asistan</a><a href="mobil.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M10 18h4"/></svg>Atölye</a></nav>
+<details class="ekranlar"><summary>Ekranlar</summary><nav aria-label="Tüm ekranlar"><a href="index.html">Ana ekran</a><a href="siparisler.html">Portal siparişleri</a><a href="planlama.html">Planlama</a><a href="is-emri.html">İş emri</a><a href="stok.html">Stok ve depo</a><a href="fason.html" aria-current="page">Fason ve satın alma</a><a href="kalite.html">Kalite</a><a href="sevkiyat.html">Sevkiyat</a><a href="asistan.html">Şirket asistanı</a><a href="mobil.html">Atölye ekranları</a><hr><a href="../index.html">Rehbere dön</a></nav></details>
+<script>
+(function () {
+  var k = document.querySelector('.akis-kutu'), a = k && k.querySelector('.adim[aria-current]');
+  if (a && k.scrollWidth > k.clientWidth) k.scrollLeft = a.offsetLeft - (k.clientWidth - a.offsetWidth) / 2;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ana ekran, Kesesan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ust">
+  <div class="ust-sira">
+    <a class="marka" href="index.html" aria-label="Kesesan ana ekran"><i aria-hidden="true"></i>Kesesan</a>
+    <nav class="yan" aria-label="Diğer ekranlar"><a href="index.html" aria-current="page">Ana ekran</a><a href="stok.html">Stok</a><a href="asistan.html">Asistan</a><a href="mobil.html">Atölye ekranları</a></nav>
+    <div class="kim"><b>Ahmetcan Bey</b><span class="uzun">, yönetim</span><br><span class="n">08.12.2026 Salı 09:42</span></div>
+  </div>
+  <div class="akis-kutu"><nav class="akis" aria-label="Üretim akışı"><a class="adim dikkat" href="siparisler.html"><span class="ust-sat"><span class="ad">Sipariş</span><span class="say">14</span></span><span class="alt">bugün değişen</span></a><a class="adim dikkat" href="planlama.html"><span class="ust-sat"><span class="ad">Planlama</span><span class="say">6</span></span><span class="alt">onay bekliyor</span></a><a class="adim dur" href="is-emri.html"><span class="ust-sat"><span class="ad">Üretim</span><span class="say">11</span></span><span class="alt">açık iş emri, 1 gecikme</span></a><a class="adim " href="fason.html"><span class="ust-sat"><span class="ad">Fason</span><span class="say">9</span></span><span class="alt">lot dışarıda</span></a><a class="adim dikkat" href="kalite.html"><span class="ust-sat"><span class="ad">Kalite</span><span class="say">5</span></span><span class="alt">kontrol bekliyor</span></a><a class="adim " href="sevkiyat.html"><span class="ust-sat"><span class="ad">Sevkiyat</span><span class="say">7</span></span><span class="alt">bugün sevk önerisi</span></a></nav></div>
+</header>
+<main id="icerik">
+<div class="sayfa-bas">
+  <div>
+    <h1>Hat durumu</h1>
+    <p>10 makinenin 7'si çalışıyor. Adetler personel formundan, sayaç TREX'ten; fark %1'i geçen makine sarı.</p>
+  </div>
+  <div class="eylemler">
+    <a class="dugme" href="planlama.html">Kapasite planı</a>
+    <a class="dugme ana" href="siparisler.html">Bugünkü listeleri yükle</a>
+  </div>
+</div>
+
+<section aria-label="Makine yükü">
+  <div class="makineler">
+    <article class="makine">
+      <div class="makine-bas"><span class="isik cal" role="img" aria-label="Çalışıyor"><i></i><i></i><i></i></span>
+        <div><div class="makine-ad">TRN-01</div><div class="makine-model">Citizen L20 kayar otomat</div></div></div>
+      <div class="makine-durum yesil">Çalışıyor, 5 sa 40 dk</div>
+      <div class="makine-is"><a href="is-emri.html">İE-2026-1171</a><br>Bağlantı burcu</div>
+      <div class="sayac"><div><span>Form</span><b>3.420</b></div><div><span>TREX</span><b>3.436</b></div></div>
+      <div class="ilerleme"><i style="width:57%"></i></div>
+      <div class="makine-alt"><span class="n">3.420 / 6.000</span><span>fark +16</span></div>
+    </article>
+    <article class="makine">
+      <div class="makine-bas"><span class="isik cal" role="img" aria-label="Çalışıyor"><i></i><i></i><i></i></span>
+        <div><div class="makine-ad">TRN-02</div><div class="makine-model">Citizen L20 kayar otomat</div></div></div>
+      <div class="makine-durum yesil">Çalışıyor, 2 sa 05 dk</div>
+      <div class="makine-is"><a href="is-emri.html">İE-2026-1174</a><br>Mesafe pimi</div>
+      <div class="sayac"><div><span>Form</span><b>7.880</b></div><div><span>TREX</span><b>7.902</b></div></div>
+      <div class="ilerleme"><i style="width:79%"></i></div>
+      <div class="makine-alt"><span class="n">7.880 / 10.000</span><span>fark +22</span></div>
+    </article>
+    <article class="makine">
+      <div class="makine-bas"><span class="isik dur" role="img" aria-label="Duruş"><i></i><i></i><i></i></span>
+        <div><div class="makine-ad">TRN-03</div><div class="makine-model">Citizen M32 kayar otomat</div></div></div>
+      <div class="makine-durum kirmizi">Duruş: çubuk sürücü arızası, 48 dk</div>
+      <div class="makine-is"><a href="is-emri.html">İE-2026-1184</a><br>Fren hattı bağlantısı</div>
+      <div class="sayac"><div><span>Form</span><b>1.900</b></div><div><span>TREX</span><b>1.902</b></div></div>
+      <div class="ilerleme k"><i style="width:38%"></i></div>
+      <div class="makine-alt"><span class="n">1.900 / 5.000</span><span class="kirmizi">termin 09.12</span></div>
+    </article>
+    <article class="makine">
+      <div class="makine-bas"><span class="isik cal" role="img" aria-label="Çalışıyor"><i></i><i></i><i></i></span>
+        <div><div class="makine-ad">CNC-01</div><div class="makine-model">Doosan Lynx 2100</div></div></div>
+      <div class="makine-durum yesil">Çalışıyor, 3 sa 12 dk</div>
+      <div class="makine-is"><a href="is-emri.html">İE-2026-1178</a><br>Rakor gövdesi (MAN)</div>
+      <div class="sayac"><div><span>Form</span><b>640</b></div><div><span>TREX</span><b>671</b></div></div>
+      <div class="ilerleme s"><i style="width:43%"></i></div>
+      <div class="makine-alt"><span class="n">640 / 1.500</span><span class="sari">fark +31 (%4,8)</span></div>
+    </article>
+    <article class="makine">
+      <div class="makine-bas"><span class="isik cal" role="img" aria-label="Çalışıyor"><i></i><i></i><i></i></span>
+        <div><div class="makine-ad">CNC-02</div><div class="makine-model">Doosan Lynx 2100</div></div></div>
+      <div class="makine-durum yesil">Çalışıyor, 6 sa 02 dk</div>
+      <div class="makine-is"><a href="is-emri.html">İE-2026-1172</a><br>Hava valfi gövdesi</div>
+      <div class="sayac"><div><span>Form</span><b>1.210</b></div><div><span>TREX</span><b>1.218</b></div></div>
+      <div class="ilerleme"><i style="width:61%"></i></div>
+      <div class="makine-alt"><span class="n">1.210 / 2.000</span><span>fark +8</span></div>
+    </article>
+    <article class="makine">
+      <div class="makine-bas"><span class="isik cal" role="img" aria-label="Çalışıyor"><i></i><i></i><i></i></span>
+        <div><div class="makine-ad">CNC-03</div><div class="makine-model">Doosan Puma 2600</div></div></div>
+      <div class="makine-durum yesil">Çalışıyor, 1 sa 25 dk</div>
+      <div class="makine-is"><a href="is-emri.html">İE-2026-1182</a><br>Hortum nipeli (Daimler)</div>
+      <div class="sayac"><div><span>Form</span><b>2.260</b></div><div><span>TREX</span><b>2.264</b></div></div>
+      <div class="ilerleme"><i style="width:57%"></i></div>
+      <div class="makine-alt"><span class="n">2.260 / 4.000</span><span>fark +4</span></div>
+    </article>
+    <article class="makine">
+      <div class="makine-bas"><span class="isik ayar" role="img" aria-label="Ayar"><i></i><i></i><i></i></span>
+        <div><div class="makine-ad">CNC-04</div><div class="makine-model">Doosan Puma 2600</div></div></div>
+      <div class="makine-durum sari">Ayar: takım değişimi, 22 dk</div>
+      <div class="makine-is"><a href="is-emri.html">İE-2026-1176</a><br>Özel saplama M10</div>
+      <div class="sayac"><div><span>Form</span><b>2.950</b></div><div><span>TREX</span><b>2.958</b></div></div>
+      <div class="ilerleme"><i style="width:98%"></i></div>
+      <div class="makine-alt"><span class="n">2.950 / 3.000</span><span>sonra ısıl işlem</span></div>
+    </article>
+    <article class="makine">
+      <div class="makine-bas"><span class="isik ayar" role="img" aria-label="İlk parça bekliyor"><i></i><i></i><i></i></span>
+        <div><div class="makine-ad">CNC-05</div><div class="makine-model">Doosan Lynx 2100</div></div></div>
+      <div class="makine-durum sari">İlk parça kalitede, 35 dk</div>
+      <div class="makine-is"><a href="kalite.html">İE-2026-1180</a><br>Sensör tutucu (MAN)</div>
+      <div class="sayac"><div><span>Form</span><b>0</b></div><div><span>TREX</span><b>3</b></div></div>
+      <div class="ilerleme s"><i style="width:1%"></i></div>
+      <div class="makine-alt"><span class="n">0 / 800</span><span>seri üretim kilitli</span></div>
+    </article>
+    <article class="makine">
+      <div class="makine-bas"><span class="isik dur" role="img" aria-label="Bakım"><i></i><i></i><i></i></span>
+        <div><div class="makine-ad">CNC-06</div><div class="makine-model">Doosan Puma 2600</div></div></div>
+      <div class="makine-durum kirmizi">Planlı bakım, 10.12'ye kadar</div>
+      <div class="makine-is soluk">İş mili rulmanı değişiyor<br>Hakan Usta</div>
+      <div class="sayac"><div><span>Form</span><b>–</b></div><div><span>TREX</span><b>–</b></div></div>
+      <div class="ilerleme"><i style="width:0"></i></div>
+      <div class="makine-alt"><span>kapasite dışı</span><span>2 gün</span></div>
+    </article>
+    <article class="makine">
+      <div class="makine-bas"><span class="isik cal" role="img" aria-label="Çalışıyor"><i></i><i></i><i></i></span>
+        <div><div class="makine-ad">FRZ-01</div><div class="makine-model">Doosan DNM 4500 freze</div></div></div>
+      <div class="makine-durum yesil">Çalışıyor, 0 sa 50 dk</div>
+      <div class="makine-is"><a href="is-emri.html">İE-2026-1186</a><br>Hava valfi gövdesi, op. 20</div>
+      <div class="sayac"><div><span>Form</span><b>180</b></div><div><span>TREX</span><b>181</b></div></div>
+      <div class="ilerleme"><i style="width:15%"></i></div>
+      <div class="makine-alt"><span class="n">180 / 1.200</span><span>fark +1</span></div>
+    </article>
+  </div>
+</section>
+
+<div class="izgara ana-yan bosluk">
+  <div class="izgara">
+    <div class="izgara iki">
+      <section class="panel">
+        <div class="panel-bas"><h2>Bugün değişen siparişler</h2><a href="siparisler.html">Karşılaştırmayı aç</a></div>
+        <div class="rakamlar" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+          <div><b>4</b><span>yeni satır</span></div>
+          <div><b class="sari">5</b><span>adet değişti</span></div>
+          <div><b class="sari">3</b><span>termin kaydı</span></div>
+          <div><b class="kirmizi">1</b><span>iptal</span></div>
+        </div>
+        <p class="soluk bosluk" style="font-size:13px">Mercedes 07:12, Daimler 07:15, MAN 07:31 yüklendi. 31 satır değişmedi.</p>
+      </section>
+      <section class="panel">
+        <div class="panel-bas"><h2>Mutabakat bekliyor</h2><span class="soluk">Emre Demir'in listesi</span></div>
+        <ul class="satirlar">
+          <li><div class="sol"><a class="kod" href="siparisler.html">5500234418 / 30</a><span class="parca">Hortum nipeli, Daimler</span></div>
+            <div class="sag"><span class="d s">Düşüş 500, sevk 800</span></div></li>
+          <li><div class="sol"><a class="kod" href="siparisler.html">4500819874 / 10</a><span class="parca">Mesafe pimi, Mercedes</span></div>
+            <div class="sag"><span class="d s">Düşüş 0, sevk 1.500</span></div></li>
+        </ul>
+        <p class="soluk" style="font-size:13px;margin-top:8px">Portal henüz güncellenmedi; çift düşüm yapılmadı.</p>
+      </section>
+    </div>
+
+    <section class="panel">
+      <div class="panel-bas"><h2>Termini kayan satırlar ve geciken iş emirleri</h2><a href="planlama.html">Planlamada aç</a></div>
+      <div class="tablo-kutu">
+        <table>
+          <thead><tr><th>Sipariş / iş emri</th><th>Parça</th><th>Termin</th><th class="n">Kalan</th><th>Durum</th></tr></thead>
+          <tbody>
+            <tr class="hata"><td><a class="kod" href="is-emri.html">İE-2026-1184</a></td><td>A 941 431 55 12<span class="parca">Fren hattı bağlantısı</span></td><td class="n">09.12.2026</td><td class="n">3.100</td><td><span class="d k">TRN-03 duruşta, 1 gün geride</span></td></tr>
+            <tr class="vurgu"><td><span class="kod">KSN-MAN-000412</span></td><td>81.45101.0207<span class="parca">Rakor gövdesi</span></td><td class="n">15.12 → 11.12</td><td class="n">860</td><td><span class="d s">Termin öne çekildi, K1 kaplama gerekli</span></td></tr>
+            <tr class="vurgu"><td><span class="kod">4500812290 / 20</span></td><td>A 941 220 08 14<span class="parca">Hava valfi gövdesi</span></td><td class="n">18.12 → 22.12</td><td class="n">1.190</td><td><span class="d m">Termin ileri kaydı, plan rahatladı</span></td></tr>
+            <tr><td><a class="kod" href="is-emri.html">İE-2026-1180</a></td><td>81.97701.0133<span class="parca">Sensör tutucu</span></td><td class="n">12.12.2026</td><td class="n">800</td><td><span class="d s">İlk parça onayı bekliyor</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="izgara iki">
+      <section class="panel">
+        <div class="panel-bas"><h2>Fasonda bekleyen</h2><a href="fason.html">Fason</a></div>
+        <ul class="satirlar">
+          <li><div class="sol">Yıldız Kaplama<span class="parca">Rakor gövdesi K0, çinko-nikel</span></div><div class="sag"><span class="n">1.200</span><span class="parca">termin 10.12</span></div></li>
+          <li><div class="sol">Bilgin Isıl İşlem<span class="parca">Özel saplama M10, ıslah</span></div><div class="sag"><span class="n kirmizi">1.500</span><span class="parca kirmizi">2 gün gecikti</span></div></li>
+          <li><div class="sol">Özdemir Taşlama<span class="parca">Mesafe pimi, punta taşlama</span></div><div class="sag"><span class="n">4.000</span><span class="parca">termin 11.12</span></div></li>
+        </ul>
+      </section>
+      <section class="panel">
+        <div class="panel-bas"><h2>Bugünkü sevk önerisi</h2><a href="sevkiyat.html">Sevkiyatı aç</a></div>
+        <ul class="satirlar">
+          <li><div class="sol">Mercedes-Benz Türk<span class="parca">3 satır, 4 lot</span></div><div class="sag"><span class="n">5.400 adet</span><span class="parca">hazır</span></div></li>
+          <li><div class="sol">Daimler Truck<span class="parca">1 satır, kısmi sevk</span></div><div class="sag"><span class="n">1.200 adet</span><span class="parca sari">260 ad blokeli</span></div></li>
+          <li><div class="sol">MAN Türkiye<span class="parca">2 satır</span></div><div class="sag"><span class="n">1.000 adet</span><span class="parca">hazır</span></div></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+
+  <aside class="panel">
+    <div class="panel-bas"><h2>Asistanın sabah özeti</h2><span class="soluk n">08:05</span></div>
+    <div class="asistan-not">
+      <p>Dün akşamdan beri 13 sipariş satırı değişti. En önemlisi MAN rakor gövdesinin termini 4 gün öne çekildi; kaplamadan dönüş 10.12'de, sevk 11.12'de mümkün görünüyor. <span class="kaynak">KSN-MAN-000412</span></p>
+      <p>Fren hattı bağlantısı için Ø18 pirinçte 129 kg eksik var. Sarbak Metal teslimi 10.12; TRN-03 arızası sürerse 09.12 termini kaçar. <span class="kaynak">İE-2026-1184, SA-2026-0388</span></p>
+      <p>CNC-01'de form ile TREX arasında %4,8 fark var, ayar parçaları forma yazılmamış olabilir. <span class="kaynak">İE-2026-1178</span></p>
+    </div>
+    <div class="eylemler bosluk">
+      <a class="dugme" href="asistan.html">Asistana sor</a>
+      <a class="dugme" href="asistan.html#gorevler">Takip görevleri (4)</a>
+    </div>
+    <div class="duzenle bosluk"><span class="tutamac" aria-hidden="true">⋮⋮</span>Bu ana ekrandaki panelleri sürükleyip sıralayabilir, istemediğinizi gizleyebilirsiniz. <button class="dugme kucuk" type="button">Paneli düzenle</button></div>
+  </aside>
+</div>
+
+</main>
+<footer class="alt-bilgi">Ön tasarım · örnek veri · Webizmo</footer>
+<nav class="sekme-cubugu" aria-label="Tablet menüsü"><a href="index.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Ana ekran</a><a href="stok.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>Stok</a><a class="eylem" href="mobil.html#adet">Adet gir</a><a href="asistan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Asistan</a><a href="mobil.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M10 18h4"/></svg>Atölye</a></nav>
+<details class="ekranlar"><summary>Ekranlar</summary><nav aria-label="Tüm ekranlar"><a href="index.html" aria-current="page">Ana ekran</a><a href="siparisler.html">Portal siparişleri</a><a href="planlama.html">Planlama</a><a href="is-emri.html">İş emri</a><a href="stok.html">Stok ve depo</a><a href="fason.html">Fason ve satın alma</a><a href="kalite.html">Kalite</a><a href="sevkiyat.html">Sevkiyat</a><a href="asistan.html">Şirket asistanı</a><a href="mobil.html">Atölye ekranları</a><hr><a href="../index.html">Rehbere dön</a></nav></details>
+<script>
+(function () {
+  var k = document.querySelector('.akis-kutu'), a = k && k.querySelector('.adim[aria-current]');
+  if (a && k.scrollWidth > k.clientWidth) k.scrollLeft = a.offsetLeft - (k.clientWidth - a.offsetWidth) / 2;
+})();
+</script>
+</body>
+</html>

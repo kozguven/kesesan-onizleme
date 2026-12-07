@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Stok ve depo, Kesesan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ust">
+  <div class="ust-sira">
+    <a class="marka" href="index.html" aria-label="Kesesan ana ekran"><i aria-hidden="true"></i>Kesesan</a>
+    <nav class="yan" aria-label="Diğer ekranlar"><a href="index.html">Ana ekran</a><a href="stok.html" aria-current="page">Stok</a><a href="asistan.html">Asistan</a><a href="mobil.html">Atölye ekranları</a></nav>
+    <div class="kim"><b>Ahmetcan Bey</b><span class="uzun">, yönetim</span><br><span class="n">08.12.2026 Salı 09:42</span></div>
+  </div>
+  <div class="akis-kutu"><nav class="akis" aria-label="Üretim akışı"><a class="adim dikkat" href="siparisler.html"><span class="ust-sat"><span class="ad">Sipariş</span><span class="say">14</span></span><span class="alt">bugün değişen</span></a><a class="adim dikkat" href="planlama.html"><span class="ust-sat"><span class="ad">Planlama</span><span class="say">6</span></span><span class="alt">onay bekliyor</span></a><a class="adim dur" href="is-emri.html"><span class="ust-sat"><span class="ad">Üretim</span><span class="say">11</span></span><span class="alt">açık iş emri, 1 gecikme</span></a><a class="adim " href="fason.html"><span class="ust-sat"><span class="ad">Fason</span><span class="say">9</span></span><span class="alt">lot dışarıda</span></a><a class="adim dikkat" href="kalite.html"><span class="ust-sat"><span class="ad">Kalite</span><span class="say">5</span></span><span class="alt">kontrol bekliyor</span></a><a class="adim " href="sevkiyat.html"><span class="ust-sat"><span class="ad">Sevkiyat</span><span class="say">7</span></span><span class="alt">bugün sevk önerisi</span></a></nav></div>
+</header>
+<main id="icerik">
+<div class="sayfa-bas">
+  <div>
+    <h1>Stok ve depo</h1>
+    <p>Her lot bir durumda ve bir sahiplikte durur. Çubuk malzeme kg, metre ve adet olarak birlikte izlenir; lot bölününce kaynağı kaybolmaz.</p>
+  </div>
+  <div class="eylemler">
+    <button class="dugme" type="button">Sayım başlat</button>
+    <a class="dugme ana" href="mobil.html#transfer">Lot taşı</a>
+  </div>
+</div>
+
+<section class="rakamlar" aria-label="Durumlara göre stok">
+  <div><b class="yesil">412</b><span>serbest lot, 38 kalem mamul</span></div>
+  <div><b class="mavi">57</b><span>rezerve, siparişe ayrılmış</span></div>
+  <div><b class="sari">23</b><span>kalite bekleyen</span></div>
+  <div><b class="kirmizi">6</b><span>blokeli, uygunsuzluk açık</span></div>
+</section>
+
+<section class="panel bosluk">
+  <div class="filtre" role="group" aria-label="Depo">
+    <button type="button" aria-pressed="true">Tüm depolar</button>
+    <button type="button" aria-pressed="false">Hammadde <b>148</b></button>
+    <button type="button" aria-pressed="false">Üretim <b>31</b></button>
+    <button type="button" aria-pressed="false">Fason <b>9</b></button>
+    <button type="button" aria-pressed="false">Kaplama <b>4</b></button>
+    <button type="button" aria-pressed="false">Kalite Kontrol <b>23</b></button>
+    <button type="button" aria-pressed="false">Merkez Depo <b>283</b></button>
+  </div>
+  <div class="tablo-kutu">
+    <table>
+      <thead><tr><th>Lot</th><th>Kalem</th><th>Depo / raf</th><th class="n">Miktar</th><th class="n">Metre</th><th class="n">Kg</th><th>Durum</th><th>Sahiplik</th><th>Giriş</th></tr></thead>
+      <tbody>
+        <tr><td class="kod">L-2611-0207-K</td><td>CuZn39Pb3 Ø22 çubuk<span class="parca">Sarbak Metal, 3.1 sertifika</span></td><td>Hammadde, HM-A-03</td><td class="n">6 çubuk + 1.080 mm</td><td class="n">19,08</td><td class="n">61,6</td><td><span class="d y">Serbest</span></td><td>Şirket malı</td><td class="n">26.11.2026</td></tr>
+        <tr><td class="kod">L-2612-0018</td><td>CuZn39Pb3 Ø18 çubuk<span class="parca">Erbakır</span></td><td>Hammadde, HM-A-05</td><td class="n">27 çubuk + 2.400 mm</td><td class="n">83,40</td><td class="n">180,1</td><td><span class="d y">Serbest</span></td><td>Şirket malı</td><td class="n">03.12.2026</td></tr>
+        <tr><td class="kod">L-2612-0009</td><td>AlMgSi1 Ø25 çubuk<span class="parca">Kalkan Alüminyum</span></td><td>Hammadde, HM-B-01</td><td class="n">77 çubuk + 1.300 mm</td><td class="n">233,10</td><td class="n">310,0</td><td><span class="d y">Serbest</span></td><td>Şirket malı</td><td class="n">02.12.2026</td></tr>
+        <tr><td class="kod">L-2612-0041-A</td><td>A 941 990 12 01<span class="parca">Bağlantı burcu</span></td><td>Merkez Depo, MD-C-12</td><td class="n">2.000 ad</td><td class="n">–</td><td class="n">82,0</td><td><span class="d y">Serbest</span></td><td>Şirket malı</td><td class="n">08.12.2026</td></tr>
+        <tr><td class="kod">L-2612-0041-B</td><td>A 941 990 12 01<span class="parca">Bağlantı burcu</span></td><td>Kalite Kontrol</td><td class="n">1.420 ad</td><td class="n">–</td><td class="n">58,2</td><td><span class="d s">Kalite bekleyen</span></td><td>Şirket malı</td><td class="n">08.12.2026</td></tr>
+        <tr class="hata"><td class="kod">L-2612-0033</td><td>A 470 140 22 60<span class="parca">Hortum nipeli</span></td><td>Kalite Kontrol, KK-B</td><td class="n">260 ad</td><td class="n">–</td><td class="n">7,8</td><td><span class="d k">Blokeli, UY-2026-0091</span></td><td>Şirket malı</td><td class="n">05.12.2026</td></tr>
+        <tr><td class="kod">L-2611-0392</td><td>81.45101.0207 K0<span class="parca">Rakor gövdesi, kaplamasız</span></td><td>Fason, Yıldız Kaplama</td><td class="n">1.200 ad</td><td class="n">–</td><td class="n">74,4</td><td><span class="d m">Fasonda</span></td><td>Şirket malı</td><td class="n">01.12.2026</td></tr>
+        <tr><td class="kod">L-2610-0115</td><td>MAN çekme kutusu, yeniden kullanım<span class="parca">ambalaj</span></td><td>Merkez Depo, MD-Z</td><td class="n">140 ad</td><td class="n">–</td><td class="n">–</td><td><span class="d y">Serbest</span></td><td>Müşteri malı, MAN</td><td class="n">14.10.2026</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="izgara iki bosluk">
+  <section class="panel">
+    <div class="panel-bas"><h2>Lot izi, L-2612-0041</h2><a href="sevkiyat.html">İzlenebilirlik raporu</a></div>
+    <ol class="rota" style="--adet:2">
+      <li class="tamam"><b>Hammadde L-2611-0207</b><span class="soluk">Sarbak Metal, Ø22, 348,8 kg çıkış</span></li>
+      <li class="tamam"><b>İE-2026-1171</b><span class="soluk">TRN-01, 3.420 adet</span></li>
+      <li><b>L-2612-0041-A, 2.000 ad</b><span class="soluk">Merkez Depo, sevk önerisinde</span></li>
+      <li><b>L-2612-0041-B, 1.420 ad</b><span class="soluk">final kontrol bekliyor</span></li>
+    </ol>
+    <p class="soluk bosluk" style="font-size:13px">Bölünen iki lot da aynı hammadde lotuna, iş emrine, teknik resim rev. C'ye bağlı kalır.</p>
+  </section>
+  <section class="panel">
+    <div class="panel-bas"><h2>Çubuk dönüşümü</h2><span class="soluk">CuZn39Pb3 Ø22</span></div>
+    <div class="rakamlar" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+      <div><b>3,23</b><span>kg / metre</span></div>
+      <div><b>9,69</b><span>kg / 3 m çubuk</span></div>
+      <div><b>111</b><span>parça / çubuk, 26 mm adım</span></div>
+    </div>
+    <p class="soluk bosluk" style="font-size:13px">Kalan çubuk boyu lotta tutulur; 300 mm altı parça hurdaya ayrılır, kesim firesi ve talaş ayrı yazılır.</p>
+  </section>
+</div>
+
+<section class="panel bosluk">
+  <div class="panel-bas"><h2>Uzun bekleyen stok</h2><span class="soluk">90 günden uzun hareketsiz</span></div>
+  <div class="tablo-kutu">
+    <table>
+      <thead><tr><th>Lot</th><th>Kalem</th><th class="n">Miktar</th><th class="n">Bekleme</th><th class="n">Değer</th><th>Öneri</th></tr></thead>
+      <tbody>
+        <tr><td class="kod">L-2607-0021</td><td>A 941 220 08 14<span class="parca">Hava valfi gövdesi, eski rev. B</span></td><td class="n">340 ad</td><td class="n">152 gün</td><td class="n">969 €</td><td>Rev. B müşteride geçersiz, hurda ya da yeniden işleme kararı</td></tr>
+        <tr><td class="kod">L-2608-0144</td><td>11SMnPb30 Ø16 çubuk</td><td class="n">212 kg</td><td class="n">118 gün</td><td class="n">31.800 TL</td><td>Mesafe pimi siparişine ayır, İE-2026-1188 adayı</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+<footer class="alt-bilgi">Ön tasarım · örnek veri · Webizmo</footer>
+<nav class="sekme-cubugu" aria-label="Tablet menüsü"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Ana ekran</a><a href="stok.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>Stok</a><a class="eylem" href="mobil.html#transfer">Lot taşı</a><a href="asistan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Asistan</a><a href="mobil.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M10 18h4"/></svg>Atölye</a></nav>
+<details class="ekranlar"><summary>Ekranlar</summary><nav aria-label="Tüm ekranlar"><a href="index.html">Ana ekran</a><a href="siparisler.html">Portal siparişleri</a><a href="planlama.html">Planlama</a><a href="is-emri.html">İş emri</a><a href="stok.html" aria-current="page">Stok ve depo</a><a href="fason.html">Fason ve satın alma</a><a href="kalite.html">Kalite</a><a href="sevkiyat.html">Sevkiyat</a><a href="asistan.html">Şirket asistanı</a><a href="mobil.html">Atölye ekranları</a><hr><a href="../index.html">Rehbere dön</a></nav></details>
+<script>
+(function () {
+  var k = document.querySelector('.akis-kutu'), a = k && k.querySelector('.adim[aria-current]');
+  if (a && k.scrollWidth > k.clientWidth) k.scrollLeft = a.offsetLeft - (k.clientWidth - a.offsetWidth) / 2;
+})();
+</script>
+</body>
+</html>

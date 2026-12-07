@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Planlama | Kesesan Üretim Yönetimi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ust">
+<a class="marka" href="index.html"><svg viewBox="0 0 26 26" aria-hidden="true"><polygon points="13,1.5 23,7.25 23,18.75 13,24.5 3,18.75 3,7.25" fill="none" stroke="#B8860B" stroke-width="2"/><circle cx="13" cy="13" r="4.6" fill="none" stroke="#F4F1EA" stroke-width="1.8"/></svg>Kesesan</a>
+<nav class="moduller" aria-label="Modüller"><a href="index.html">Ana ekran</a><a href="siparisler.html">Siparişler</a><a href="planlama.html" aria-current="page">Planlama</a><a href="is-emri.html">İş emri</a><a href="stok.html">Stok</a><a href="fason.html">Fason</a><a href="kalite.html">Kalite</a><a href="sevkiyat.html">Sevkiyat</a><a href="asistan.html">Asistan</a><a href="mobil.html">Tablet</a></nav>
+<div class="oturum"><span class="tarih">08.12.2026</span><span class="ad-soyad"><b>Ahmetcan Bey</b>, yönetim</span><span class="bas-harf" aria-hidden="true">A</span></div>
+</header>
+<div class="duzen">
+<main class="is-alani" id="icerik">
+<div class="baslik-satir">
+ <div><h1>Net ihtiyaç ve makine planı</h1><p>Açık siparişler, eldeki stok ve devam eden üretimle karşılaştırıldı. Son hesap 08:16.</p></div>
+ <div class="eylemler"><button class="dugme ince" type="button">Yeniden hesapla</button><button class="dugme ana" type="button">Seçilen önerileri onayla</button></div>
+</div>
+
+<section class="foy" aria-labelledby="h-net">
+ <div class="foy-bas"><h2 id="h-net">Net ihtiyaç</h2><span class="ikincil kucuk">Net ihtiyaç = açık sipariş − (mamul + yarı mamul + fasondaki + devam eden üretim). Bloke ve başka siparişe ayrılmış stok sayılmaz.</span></div>
+ <div class="tablo-kutu"><table>
+  <thead><tr><th><span class="gizli">Seç</span></th><th>Parça</th><th class="say">Açık sipariş</th><th class="say">Mamul</th><th class="say">Yarı mamul</th><th class="say">Fasonda</th><th class="say">Devam eden</th><th class="say">Net ihtiyaç</th><th>Öneri</th></tr></thead>
+  <tbody>
+   <tr class="secili"><td><input type="checkbox" checked aria-label="İE-2026-1190 önerisini seç" style="width:22px;min-height:22px"></td><td><span class="parca"><span class="no">A 941 990 12 01</span><span class="rev">Rev D</span><span class="adi">Bağlantı burcu</span></span></td><td class="say">8.400</td><td class="say">2.400</td><td class="say">0</td><td class="say">0</td><td class="say">4.000</td><td class="say"><b>2.000</b></td><td>Ek iş emri <a class="mono" href="is-emri.html">İE-2026-1190</a>, TRN-02</td></tr>
+   <tr><td><input type="checkbox" checked aria-label="İE-2026-1178 önerisini seç" style="width:22px;min-height:22px"></td><td><span class="parca"><span class="no">A 000 990 47 05</span><span class="rev">Rev A</span><span class="adi">Özel saplama M10</span></span></td><td class="say">6.000</td><td class="say">0</td><td class="say">0</td><td class="say">3.000</td><td class="say">0</td><td class="say"><b>3.000</b></td><td><a class="mono" href="is-emri.html">İE-2026-1178</a>, CNC-05 <span class="durum d-uyari">Hammadde eksik</span></td></tr>
+   <tr><td></td><td><span class="parca"><span class="no">A 941 431 55 12</span><span class="rev">Rev C</span><span class="adi">Fren hattı bağlantısı</span></span></td><td class="say">5.000</td><td class="say">0</td><td class="say">0</td><td class="say">0</td><td class="say">5.000</td><td class="say">0</td><td class="ikincil">Karşılanıyor</td></tr>
+   <tr><td></td><td><span class="parca"><span class="no">A 960 421 03 77</span><span class="rev">Rev A</span><span class="adi">Mesafe pimi</span></span></td><td class="say">7.000</td><td class="say">2.000</td><td class="say">0</td><td class="say">5.900</td><td class="say">0</td><td class="say pas">−900</td><td><span class="durum d-bekle">Sipariş azaldı, 900 fazla</span></td></tr>
+   <tr><td></td><td><span class="parca"><span class="no">A 470 140 22 60</span><span class="rev">Rev B</span><span class="adi">Hortum nipeli</span></span></td><td class="say">4.500</td><td class="say">1.500</td><td class="say">0</td><td class="say">0</td><td class="say">3.000</td><td class="say">0</td><td class="ikincil">Karşılanıyor, 700 adet mutabakatta</td></tr>
+   <tr><td></td><td><span class="parca"><span class="no">A 941 220 08 14</span><span class="rev">Rev B</span><span class="adi">Hava valfi gövdesi</span></span></td><td class="say">1.600</td><td class="say">800</td><td class="say">0</td><td class="say">0</td><td class="say">1.600</td><td class="say pas">−800</td><td><span class="durum d-bekle">İş emri adedini gözden geçirin</span></td></tr>
+   <tr><td></td><td><span class="parca"><span class="no">81.45101.0207</span><span class="rev">Rev 03</span><span class="adi">Rakor gövdesi</span></span></td><td class="say">2.500</td><td class="say">1.000</td><td class="say">0</td><td class="say">1.500</td><td class="say">0</td><td class="say">0</td><td class="ikincil">1.500 kaplamada, 09.12 dönüş</td></tr>
+   <tr><td></td><td><span class="parca"><span class="no">81.97701.0133</span><span class="rev">Rev 01</span><span class="adi">Sensör tutucu</span></span></td><td class="say">0</td><td class="say">0</td><td class="say">140</td><td class="say">0</td><td class="say">0</td><td class="say">0</td><td><span class="durum d-iptal">Sipariş iptal, karar bekliyor</span></td></tr>
+  </tbody></table></div>
+</section>
+
+<section class="foy" aria-labelledby="h-gan">
+ <div class="foy-bas"><h2 id="h-gan">Makine planı, 07-12 Aralık</h2>
+  <span class="gantt-anahtar kucuk"><span><i class="k-normal"></i>Planlı</span><span><i class="k-taslak"></i>Onay bekliyor</span><span><i class="k-gec"></i>Gecikme ya da eksik</span><span><i class="k-dur"></i>Durduruldu</span></span></div>
+ <div class="tablo-kutu"><div class="gantt">
+  <div class="g-bas"><span></span><span>Pzt 07</span><span class="bugun">Salı 08</span><span>Çar 09</span><span>Per 10</span><span>Cum 11</span><span>Cmt 12</span></div>
+  <div class="g-satir"><span class="g-m">CNC-01</span><div class="g-iz"><a class="g-is" style="left:0;width:25%" href="is-emri.html"><b>İE-2026-1180</b> Rakor gövdesi</a><a class="g-is" style="left:34%;width:40%" href="is-emri.html"><b>İE-2026-1181</b> Rakor gövdesi 2. parti</a></div></div>
+  <div class="g-satir"><span class="g-m">CNC-02</span><div class="g-iz"><a class="g-is" style="left:17%;width:34%" href="is-emri.html"><b>İE-2026-1172</b> Hortum nipeli</a></div></div>
+  <div class="g-satir"><span class="g-m">CNC-03</span><div class="g-iz"><a class="g-is taslak" style="left:8%;width:72%" href="is-emri.html"><b>İE-2026-1174</b> Hava valfi gövdesi, ilk parça onayında</a></div></div>
+  <div class="g-satir"><span class="g-m">CNC-04</span><div class="g-iz"><a class="g-is" style="left:0;width:66%" href="is-emri.html"><b>İE-2026-1182</b> Hortum nipeli</a></div></div>
+  <div class="g-satir"><span class="g-m">CNC-05</span><div class="g-iz"><a class="g-is" style="left:0;width:40%" href="is-emri.html"><b>İE-2026-1177</b> Saplama ön işlem</a><a class="g-is gec" style="left:40%;width:60%" href="is-emri.html"><b>İE-2026-1178</b> Özel saplama M10, çubuk bekliyor</a></div></div>
+  <div class="g-satir"><span class="g-m">CNC-06</span><div class="g-iz"><a class="g-is dur" style="left:0;width:16%" href="is-emri.html"><b>İE-2026-1187</b> Durdu</a></div></div>
+  <div class="g-satir"><span class="g-m">TRN-01</span><div class="g-iz"><a class="g-is" style="left:0;width:80%" href="is-emri.html"><b>İE-2026-1176</b> Mesafe pimi</a></div></div>
+  <div class="g-satir"><span class="g-m">TRN-02</span><div class="g-iz"><a class="g-is" style="left:0;width:68%" href="is-emri.html"><b>İE-2026-1171</b> Bağlantı burcu</a><a class="g-is taslak" style="left:68%;width:32%" href="is-emri.html"><b>İE-2026-1190</b> Taslak</a></div></div>
+  <div class="g-satir"><span class="g-m">TRN-03</span><div class="g-iz"><a class="g-is gec" style="left:0;width:58%" href="is-emri.html"><b>İE-2026-1185</b> Fren hattı bağlantısı, 1 gün geride</a></div></div>
+  <div class="g-satir"><span class="g-m">FRZ-01</span><div class="g-iz"><a class="g-is" style="left:50%;width:33%" href="is-emri.html"><b>İE-2026-1179</b> Valf gövdesi frezeleme</a></div></div>
+ </div></div>
+ <div class="foy-ic kucuk ikincil">Bloğu sürükleyerek başka makineye ya da güne taşıyabilirsiniz; taşınan iş emri onaya düşer.</div>
+</section>
+
+<div class="izgara">
+ <section class="foy s6" aria-labelledby="h-eks">
+  <div class="foy-bas"><h2 id="h-eks">Eksik hammadde</h2><a class="dugme kucuk ince" href="fason.html">Satın alma talebi aç</a></div>
+  <div class="tablo-kutu"><table>
+   <thead><tr><th>Malzeme</th><th>İş emri</th><th class="say">Gerekli</th><th class="say">Serbest</th><th class="say">Eksik</th><th>Durum</th></tr></thead>
+   <tbody>
+    <tr><td>42CrMo4 Ø12 çubuk</td><td class="mono nw">İE-2026-1178</td><td class="say">290 kg</td><td class="say">85 kg</td><td class="say pas">205 kg</td><td>Sarbak Metal, 11.12 <span class="mono kucuk">SAS-2026-0318</span></td></tr>
+    <tr><td>11SMnPb30 Ø16 çubuk</td><td class="mono nw">İE-2026-1188</td><td class="say">190 kg</td><td class="say">40 kg</td><td class="say pas">150 kg</td><td>Lot L-2612-0033 kalite bekliyor (180 kg)</td></tr>
+    <tr><td>CuZn39Pb3 Ø22 çubuk</td><td class="mono nw">İE-2026-1190</td><td class="say">212 kg</td><td class="say">638 kg</td><td class="say">0</td><td class="yesil">Yeterli, 22 çubuk ayrılır</td></tr>
+   </tbody></table></div>
+ </section>
+ <section class="foy s6" aria-labelledby="h-onay">
+  <div class="foy-bas"><h2 id="h-onay">Planlama onayı bekleyen</h2><span class="ikincil">Seda Yılmaz</span></div>
+  <ul class="liste">
+   <li><div class="sol"><b class="mono">İE-2026-1190</b> Bağlantı burcu, 2.000 adet<span class="ikincil">Mercedes 4500817231/10 adet artışı. TRN-02, başlangıç 11.12 öğleden sonra, bitiş 14.12. Hammadde yeterli.</span></div><button class="dugme kucuk pirinc" type="button">İş emrini onayla</button></li>
+   <li><div class="sol"><b class="mono">İE-2026-1187</b> Sensör tutucu, iptal edildi<span class="ikincil">140 adet yarı mamul işlendi, 1.4305 Ø20 çubuğun 62 kg'ı kullanılmadı. Yarı mamul stoğa alınabilir ya da hurdaya ayrılabilir.</span></div><span class="eylemler"><button class="dugme kucuk ince" type="button">Yarı mamulü stoğa al</button><button class="dugme kucuk ince" type="button">İş emrini kapat</button></span></li>
+  </ul>
+ </section>
+</div>
+</main>
+<aside class="baglam" aria-label="Bağlam"><h2>Plan dönemi</h2>
+<ul>
+<li><a href="#" aria-current="true">Bu hafta <span class="sayi">07-12.12</span></a></li>
+<li><a href="#">Gelecek hafta <span class="sayi">14-19.12</span></a></li>
+</ul>
+<h2>Makine grupları</h2>
+<ul>
+<li><a href="#">Doosan torna <span class="sayi">6</span></a></li>
+<li><a href="#">Citizen kayar <span class="sayi">3</span></a></li>
+<li><a href="#">Freze <span class="sayi">1</span></a></li>
+</ul>
+<div class="not"><p>Plan kendiliğinden değişmez. Sipariş değişince ilgili iş emrine uyarı düşer; kararı Seda Yılmaz verir.</p></div>
+</aside>
+<footer class="altbilgi">Ön tasarım · örnek veri · Webizmo</footer>
+</div>
+<details class="ekranlar"><summary>Ekranlar</summary><nav aria-label="Tüm ekranlar"><a href="index.html">Ana ekran</a><a href="siparisler.html">Siparişler</a><a href="planlama.html" aria-current="page">Planlama</a><a href="is-emri.html">İş emri</a><a href="stok.html">Stok</a><a href="fason.html">Fason</a><a href="kalite.html">Kalite</a><a href="sevkiyat.html">Sevkiyat</a><a href="asistan.html">Asistan</a><a href="mobil.html">Tablet</a><hr><a href="../index.html">Seçenekler rehberi</a></nav></details>
+</body>
+</html>

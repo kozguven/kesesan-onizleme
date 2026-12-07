@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Asistan | Kesesan Üretim Yönetimi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ust">
+<a class="marka" href="index.html"><svg viewBox="0 0 26 26" aria-hidden="true"><polygon points="13,1.5 23,7.25 23,18.75 13,24.5 3,18.75 3,7.25" fill="none" stroke="#B8860B" stroke-width="2"/><circle cx="13" cy="13" r="4.6" fill="none" stroke="#F4F1EA" stroke-width="1.8"/></svg>Kesesan</a>
+<nav class="moduller" aria-label="Modüller"><a href="index.html">Ana ekran</a><a href="siparisler.html">Siparişler</a><a href="planlama.html">Planlama</a><a href="is-emri.html">İş emri</a><a href="stok.html">Stok</a><a href="fason.html">Fason</a><a href="kalite.html">Kalite</a><a href="sevkiyat.html">Sevkiyat</a><a href="asistan.html" aria-current="page">Asistan</a><a href="mobil.html">Tablet</a></nav>
+<div class="oturum"><span class="tarih">08.12.2026</span><span class="ad-soyad"><b>Ahmetcan Bey</b>, yönetim</span><span class="bas-harf" aria-hidden="true">A</span></div>
+</header>
+<div class="duzen">
+<main class="is-alani" id="icerik">
+<div class="baslik-satir">
+ <div><h1>Şirket asistanı</h1><p>Program kayıtları üzerinden Türkçe soru sorun. Her cevapta dayandığı kayıtlar yazar.</p></div>
+</div>
+<div class="izgara">
+ <section class="foy s7 sohbet" aria-labelledby="h-soh">
+  <div class="foy-bas"><h2 id="h-soh">Termin riski ve marj</h2><span class="ikincil kucuk">Bugün 09:02</span></div>
+  <div class="mesajlar">
+   <div class="msj ben"><p>Bu hafta Mercedes'e termini kaçırma riski olan sipariş var mı?</p></div>
+   <div class="msj yz">
+    <p>İki satıra bakmak gerekiyor:</p>
+    <ul>
+     <li>Fren hattı bağlantısı, 4500817231/20. <span class="mono">İE-2026-1185</span> bir gün geride, ancak Mercedes bu sabah termini 18.12'den 23.12'ye kaydırdı. Şu hızla 11.12'de biter, risk yok.</li>
+     <li>Özel saplama M10, 4500819874/10, termin 05.01.2027. Çubuk 11.12'de gelirse giriş kontrolünden sonra CNC-05'te 4 vardiya, ardından ıslah ve K0 kaplama yaklaşık 6 iş günü. Bitiş 23.12 civarı, yaklaşık 7 iş günü pay kalıyor.</li>
+    </ul>
+    <p class="kaynaklar">Kaynak: <a class="kaynak" href="is-emri.html">İE-2026-1185</a> <a class="kaynak" href="siparisler.html">4500817231/20</a> <a class="kaynak" href="planlama.html">İE-2026-1178</a> <a class="kaynak" href="fason.html">SAS-2026-0318</a></p>
+   </div>
+   <div class="msj ben"><p>Bağlantı burcunun kasımdaki marjı ne?</p></div>
+   <div class="msj yz">
+    <p>Kasımda 9.600 adet sevk edildi, satış 8.256 € (birim 0,86 €). Fiili birim maliyet 0,61 €: malzeme 0,34, makine ve işçilik 0,22, genel gider 0,05. Marj <b>%29</b>.</p>
+    <p>Aralıkta sipariş 5.000 adet kademesine geçtiği için birim fiyat 0,82 € oluyor; maliyet aynı kalırsa marj %26'ya iner.</p>
+    <p class="kaynaklar">Kaynak: <a class="kaynak" href="sevkiyat.html">Kasım irsaliyeleri, 4 adet</a> <a class="kaynak" href="siparisler.html">Sözleşme fiyatı A 941 990 12 01</a> <a class="kaynak" href="is-emri.html">İE-2026-1149</a></p>
+   </div>
+   <div class="msj ben"><p>Her sabah 08:00'de termini 3 günden az kalan ve hammaddesi eksik iş emirlerini planlamaya e-postala.</p></div>
+   <div class="msj yz">
+    <p>Takip görevi taslağı:</p>
+    <dl class="antet kucuk" style="--kol:2;margin:8px 0 10px">
+     <div class="genis"><dt>Ne zaman</dt><dd style="font-family:var(--govde)">Hafta içi her gün 08:00</dd></div>
+     <div class="genis"><dt>Koşul</dt><dd style="font-family:var(--govde)">Açık iş emri, termine 3 günden az, eksik hammaddesi var</dd></div>
+     <div><dt>Kime</dt><dd style="font-family:var(--govde)">Seda Yılmaz</dd></div>
+     <div><dt>Bugün çalışsaydı</dt><dd style="font-family:var(--govde)">0 iş emri</dd></div>
+    </dl>
+    <div class="eylemler"><button class="dugme kucuk pirinc" type="button">Takip görevini kaydet</button><button class="dugme kucuk ince" type="button">Değiştir</button></div>
+   </div>
+  </div>
+  <form class="soru" onsubmit="return false"><label for="soru" class="gizli">Sorunuz</label><textarea id="soru" rows="2" placeholder="Örnek: CNC-03'ün bu haftaki duruş nedenleri neler?"></textarea><button class="dugme ana" type="submit">Sor</button></form>
+ </section>
+
+ <div class="s5" style="display:flex;flex-direction:column;gap:20px">
+  <section class="foy" style="margin:0" aria-labelledby="h-tak">
+   <div class="foy-bas"><h2 id="h-tak">Takip görevleri</h2><span class="ikincil kucuk">5 görev</span></div>
+   <ul class="liste">
+    <li><div class="sol"><b>Termini yakın, hammaddesi eksik iş emirleri</b><span class="ikincil">Hafta içi 08:00, Seda Yılmaz'a e-posta</span></div><span class="durum d-bekle">Taslak</span></li>
+    <li><div class="sol"><b>Günlük sipariş değişiklik özeti</b><span class="ikincil">Her gün 08:20, ana ekran ve Ahmetcan Bey'e e-posta. Son: bugün 08:20</span></div><span class="durum d-ok">Çalışıyor</span></li>
+    <li><div class="sol"><b>Mutabakat bekleyen portal satırları</b><span class="ikincil">Her yüklemeden sonra, Emre Demir'in iş listesine</span></div><span class="durum d-ok">Çalışıyor</span></li>
+    <li><div class="sol"><b>Dönüşü geciken fason partileri</b><span class="ikincil">Hafta içi 10:00, Emre Demir'e e-posta. Son: dün, 1 parti</span></div><span class="durum d-ok">Çalışıyor</span></li>
+    <li><div class="sol"><b>Haftalık makine yükü ve TREX verimi</b><span class="ikincil">Pazartesi 07:30, Ahmetcan Bey'e rapor</span></div><span class="durum d-ok">Çalışıyor</span></li>
+   </ul>
+  </section>
+  <section class="foy" style="margin:0" aria-labelledby="h-deg">
+   <div class="foy-bas"><h2 id="h-deg">Onay bekleyen kayıt değişikliği</h2></div>
+   <div class="foy-ic">
+    <p style="margin-bottom:10px">Asistan, ilk parça ölçümünden sonra şu değişikliği önerdi:</p>
+    <dl class="antet kucuk" style="--kol:3">
+     <div><dt>Kayıt</dt><dd>İE-2026-1174</dd></div>
+     <div><dt>Alan</dt><dd style="font-family:var(--govde)">Planlanan bitiş</dd></div>
+     <div class="vurgu"><dt>Değişiklik</dt><dd>10.12 yerine 11.12</dd></div>
+    </dl>
+    <p class="kucuk ikincil" style="margin:10px 0 12px">Gerekçe: valf deliği tolerans dışı, CNC-03'te ayar ve yeniden ölçüm yaklaşık 3 saat. Sipariş termini 10.12; mamul stoktaki 800 adet ilk sevki karşılıyor. Onaylayacak kişi: Seda Yılmaz.</p>
+    <div class="eylemler"><button class="dugme pirinc" type="button">Değişikliği onayla</button><button class="dugme ince" type="button">Reddet</button></div>
+   </div>
+  </section>
+ </div>
+</div>
+</main>
+<aside class="baglam" aria-label="Bağlam"><h2>Sohbetler</h2>
+<ul>
+<li><a href="#" aria-current="true">Termin riski ve marj <span class="sayi">09:02</span></a></li>
+<li><a href="#">Sarbak Metal termini <span class="sayi">dün</span></a></li>
+<li><a href="#">Kasım sevk özeti <span class="sayi">05.12</span></a></li>
+<li><a href="#">CNC-03 duruşları <span class="sayi">04.12</span></a></li>
+</ul>
+<div class="not"><p>Asistan yalnız sizin yetkinizdeki kayıtları okur. Maliyet ve marj yalnız yönetim rolüne gösterilir. Sayılar programdan alınır, tahmin edilmez.</p></div>
+</aside>
+<footer class="altbilgi">Ön tasarım · örnek veri · Webizmo</footer>
+</div>
+<details class="ekranlar"><summary>Ekranlar</summary><nav aria-label="Tüm ekranlar"><a href="index.html">Ana ekran</a><a href="siparisler.html">Siparişler</a><a href="planlama.html">Planlama</a><a href="is-emri.html">İş emri</a><a href="stok.html">Stok</a><a href="fason.html">Fason</a><a href="kalite.html">Kalite</a><a href="sevkiyat.html">Sevkiyat</a><a href="asistan.html" aria-current="page">Asistan</a><a href="mobil.html">Tablet</a><hr><a href="../index.html">Seçenekler rehberi</a></nav></details>
+</body>
+</html>

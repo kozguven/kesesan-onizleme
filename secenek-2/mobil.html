@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Atölye tableti | Kesesan</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body.mobil{background:#E9EDF2}
+.m-ust{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:20px 28px 8px;max-width:1500px;margin:0 auto}
+.m-ust p{color:var(--ikincil);margin:4px 0 0;max-width:70ch}
+.m-ust .marka-y{font-weight:700;color:var(--lac);font-size:20px}
+.sayfa{display:flex;flex-wrap:wrap;gap:28px 32px;align-items:flex-start;justify-content:center;padding:16px 28px;max-width:1500px;margin:0 auto}
+figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px;max-width:100%}
+figcaption{font-size:14px;color:#3A4656;max-width:300px;text-align:center;line-height:1.35}
+.cihaz{background:#1B2533;padding:10px;border-radius:34px;max-width:100%}
+.cihaz.tel{width:300px}
+.cihaz.tab{width:470px;padding:16px;border-radius:24px}
+.ekran{background:#fff;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;height:600px}
+.tab .ekran{border-radius:10px;height:600px}
+.durum{display:flex;justify-content:space-between;padding:6px 18px 4px;font-size:11px;font-weight:600;color:#fff;background:var(--lac)}
+.ebas{background:var(--lac);color:#fff;padding:8px 14px 12px;display:flex;align-items:center;gap:10px}
+.ebas b{font-size:17px}
+.ebas small{display:block;color:#B9C8DA;font-size:13px;font-weight:400}
+.ebas .sag-u{margin-left:auto;font-size:13px;color:#B9C8DA;text-align:right}
+.eic{flex:1;padding:12px;display:flex;flex-direction:column;gap:10px;overflow:hidden}
+.eic>*{flex-shrink:0}
+.tel .tus button{min-height:48px}
+.mb56{min-height:56px}
+.mbtn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;border-radius:4px;border:1.5px solid var(--cizgi-koyu);background:#fff;font-size:17px;font-weight:600;color:var(--metin);cursor:pointer;width:100%;padding:0 12px}
+.mbtn.mav{background:var(--mavi);border-color:var(--mavi);color:#fff}
+.mbtn.yes{background:var(--yes-dolgu);border-color:var(--yes-dolgu);color:#fff}
+.mbtn.kir{background:var(--kir);border-color:var(--kir);color:#fff}
+.mbtn.ikinci{color:var(--kir);border-color:#E3B1AB}
+.tel .mbtn{min-height:48px;font-size:16px}
+.ksatir{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--cizgi);box-shadow:inset 5px 0 0 var(--serit,#C9D1DB);min-height:56px;font-size:15px}
+.ksatir div{min-width:0;flex:1}
+.ksatir small{display:block;color:var(--ikincil);font-size:13px}
+.ksatir .no{font-size:13px}
+.ksatir.secik{background:var(--mavi-acik);border-color:#BCD4F3}
+.ksatir .tik{width:32px;height:32px;border-radius:4px;border:2px solid var(--cizgi-koyu);display:grid;place-items:center;font-weight:700;color:#fff;flex:none}
+.ksatir .tik.ok{background:var(--yes-dolgu);border-color:var(--yes-dolgu)}
+.tus{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tus button{min-height:56px;font-size:22px;font-weight:600;border:1px solid var(--cizgi-koyu);border-radius:4px;background:var(--panel);cursor:pointer;font-family:var(--rakam)}
+.tus button.yaz{font-family:var(--yazi);font-size:16px}
+.tab .tus button{min-height:56px}
+.pin{display:flex;gap:14px;justify-content:center;padding:6px 0}
+.pin i{width:16px;height:16px;border-radius:50%;border:2px solid var(--lac)}
+.pin i.d{background:var(--lac)}
+.buyuk{font-family:var(--rakam);font-size:52px;font-weight:600;color:var(--lac);line-height:1.05;text-align:center}
+.buyuk.kir{color:var(--kir)}
+.sayac-k{display:grid;grid-template-columns:64px 1fr 64px;gap:8px;align-items:center}
+.sayac-k button{height:64px;font-size:30px;border:1.5px solid var(--cizgi-koyu);background:#fff;border-radius:4px;cursor:pointer}
+.sayac-k .deger{height:64px;border:2px solid var(--mavi);border-radius:4px;display:grid;place-items:center;font-family:var(--rakam);font-size:34px;font-weight:600;color:var(--lac)}
+.etiket{font-size:14px;color:var(--ikincil);font-weight:600}
+.cip{display:flex;flex-wrap:wrap;gap:8px}
+.cip span{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border:1.5px solid var(--cizgi-koyu);border-radius:22px;font-size:15px}
+.cip span.on{background:var(--lac);border-color:var(--lac);color:#fff}
+.bant{position:relative;height:30px;padding:0 6px;background:var(--yes-acik);border:1px solid #AED6BE;border-radius:3px;margin:20px 0 18px}
+.bant b{position:absolute;top:-20px;font-family:var(--rakam);font-size:12px;font-weight:500;color:var(--ikincil)}
+.bant .m{position:absolute;top:-6px;width:3px;height:40px;background:var(--lac)}
+.bant .m::after{content:attr(data-v);position:absolute;top:42px;left:-22px;font-family:var(--rakam);font-size:12px;color:var(--lac);font-weight:600;white-space:nowrap}
+.ok-y{display:flex;align-items:center;gap:10px;font-size:15px}
+.ok-y .kutu{flex:1;border:1.5px solid var(--cizgi-koyu);border-radius:4px;padding:8px 10px}
+.ok-y .kutu small{display:block;color:var(--ikincil);font-size:12.5px}
+.ok-y .kutu b{font-size:16px}
+.ilerleme{height:8px;background:#E3E8EE;border-radius:1px;overflow:hidden}
+.ilerleme i{display:block;height:100%;background:var(--yes)}
+.uyari-bas{background:var(--kir)!important}
+.kilit-b{background:var(--tur-acik);border:1px solid #F0C99E;color:#5D3609;padding:10px 12px;font-size:15px}
+.iki-k{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kutu-s{border:1px solid var(--cizgi);padding:8px 10px}
+.kutu-s small{display:block;color:var(--ikincil);font-size:13px}
+.kutu-s b{font-family:var(--rakam);font-size:24px;color:var(--lac)}
+@media (max-width:520px){ .tab .iki-k{grid-template-columns:1fr} .sayfa{padding:12px;gap:24px} .m-ust{padding:16px 12px 4px} .cihaz.tab{padding:10px} }
+@media print{
+  @page{size:A4 landscape;margin:10mm}
+  body.mobil{background:#fff}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .ekranlar,.m-ust,.alt-bilgi{display:none!important}
+  .sayfa{zoom:.65;flex-wrap:nowrap;justify-content:space-between;align-items:flex-start;gap:0 18px;padding:0;max-width:none;break-after:page;page-break-after:always}
+  .sayfa:last-of-type{break-after:auto;page-break-after:auto}
+  figure{break-inside:avoid;page-break-inside:avoid}
+  .cihaz{box-shadow:none}
+}
+</style>
+</head>
+<body class="mobil">
+<header class="m-ust">
+ <div><div class="marka-y">Kesesan</div><h1>Atölye tableti ve telefon ekranları</h1>
+ <p>Uygulama kurulmaz; tablet ve telefon tarayıcıdan açılır. Dokunma alanları eldivenle kullanılacak büyüklükte, durumlar masaüstüyle aynı renk şeridiyle gösterilir.</p></div>
+ <a class="btn" href="index.html">Masaüstü ekranlarına dön</a>
+</header>
+<main>
+<section class="sayfa" aria-label="Üretim ekranları"><figure><div class="cihaz tel"><div class="ekran"><div class="durum"><span>09:12</span><span>Kesesan ağı, %78</span></div><div class="ebas"><div><b>Kesesan atölye</b><small>Tableti kim kullanıyor?</small></div></div>
+<div class="eic">
+ <div class="ksatir secik" style="--serit:var(--mavi)"><div><b>Ali Kurt</b><small>Operatör, CNC-03</small></div></div>
+ <div class="ksatir"><div><b>Hakan Usta</b><small>Vardiya amiri</small></div></div>
+ <div class="etiket" style="text-align:center">PIN</div>
+ <div class="pin" aria-label="PIN, 2 hane girildi"><i class="d"></i><i class="d"></i><i></i><i></i></div>
+ <div class="tus"><button>1</button><button>2</button><button>3</button><button>4</button><button>5</button><button>6</button><button>7</button><button>8</button><button>9</button><button class="yaz">Sil</button><button>0</button><button class="yaz">Gir</button></div>
+</div></div></div><figcaption>Giriş: kişi seçilir, 4 haneli PIN girilir; tablet atölyede ortak kullanılır.</figcaption></figure><figure><div class="cihaz tab"><div class="ekran"><div class="durum"><span>09:12</span><span>Kesesan ağı, %78</span></div><div class="ebas"><div><b>İş emirlerim</b><small>Ali Kurt, CNC-03, 1. vardiya</small></div><div class="sag-u">08.12.2026<br>Çıkış</div></div>
+<div class="eic">
+ <div class="ksatir" style="--serit:var(--mavi);min-height:76px"><div><span class="no">İE-2026-1178</span> <b>Bağlantı burcu</b><small>Seri üretim, bu vardiya 610 adet, toplam 3.410 / 4.000</small><div class="ilerleme" style="margin-top:6px"><i style="width:85%"></i></div></div><span class="rozet r-mavi">Devam</span></div>
+ <div class="ksatir" style="--serit:var(--tur);min-height:76px"><div><span class="no">İE-2026-1186</span> <b>Bağlantı burcu</b><small>Sırada, 2.550 adet. Hammadde giriş kalitede</small></div><span class="rozet r-tur">Bekliyor</span></div>
+ <div class="ksatir" style="--serit:var(--yes);min-height:76px"><div><span class="no">İE-2026-1170</span> <b>Bağlantı burcu</b><small>Bitti 28.11, 1.800 adet</small></div><span class="rozet r-yes">Bitti</span></div>
+ <div class="kutu-s"><small>Teknik resim, rev. C</small>Ø12 H7 iç çap, saatte 5 ölçüm. Sonraki ölçüm 10:00.</div>
+ <div style="margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px"><button class="mbtn">Teknik resim</button><button class="mbtn mav">Üretim gir</button></div>
+</div></div></div><figcaption>Operatörün iş emri listesi: yalnız kendi makinesindeki işler, sırasıyla.</figcaption></figure><figure><div class="cihaz tab"><div class="ekran"><div class="durum"><span>09:12</span><span>Kesesan ağı, %78</span></div><div class="ebas"><div><b>Üretim ve fire</b><small><span class="no">İE-2026-1178</span>, Bağlantı burcu, CNC-03</small></div><div class="sag-u">1. vardiya</div></div>
+<div class="eic">
+ <div class="etiket">Sağlam adet, bu vardiya</div>
+ <div class="sayac-k"><button aria-label="Azalt">−</button><div class="deger">610</div><button aria-label="Artır">+</button></div>
+ <div class="iki-k"><div class="kutu-s"><small>TREX sayacı, karşılaştırma</small><b>624</b></div><div class="kutu-s"><small>Fark</small><b style="color:var(--tur-koyu)">+14</b></div></div>
+ <div class="iki-k">
+  <div><div class="etiket">Uygunsuz</div><div class="sayac-k" style="grid-template-columns:56px 1fr 56px"><button>−</button><div class="deger" style="font-size:26px">2</div><button>+</button></div></div>
+  <div><div class="etiket">Ayar parçası</div><div class="sayac-k" style="grid-template-columns:56px 1fr 56px"><button>−</button><div class="deger" style="font-size:26px">0</div><button>+</button></div></div>
+ </div>
+ <div class="etiket">Fire nedeni</div>
+ <div class="cip"><span class="on">Ölçü dışı</span><span>Çapak</span><span>Takım kırıldı</span><span>Malzeme hatası</span></div>
+ <button class="mbtn yes" style="margin-top:auto;min-height:64px">Kaydet, Hakan Usta’ya gönder</button>
+</div></div></div><figcaption>Üretim adedi ve fire formu: esas olan bu sayı; TREX sayacı yanında kontrol için görünür.</figcaption></figure><figure><div class="cihaz tel"><div class="ekran"><div class="durum"><span>09:12</span><span>Kesesan ağı, %78</span></div><div class="ebas"><div><b>İlk parça onayı</b><small><span class="no">İE-2026-1184</span>, CNC-06</small></div></div>
+<div class="eic">
+ <div class="kilit-b"><b>Seri üretim kilitli.</b> Kalite ilk parçayı onaylamadan adet girilemez.</div>
+ <div class="kutu-s"><small>Parça</small>Hortum nipeli, <span class="no">A 470 140 22 60</span></div>
+ <div class="kutu-s"><small>Hazır ilk parça</small><b>3</b> adet, numune kutusu 2</div>
+ <div class="ksatir" style="--serit:var(--yes)"><div><b>İstek gönderildi</b><small>Murat Kaya, 08:42</small></div><span class="tik ok">✓</span></div>
+ <div class="ksatir" style="--serit:var(--tur)"><div><b>Kalite ölçüyor</b><small>Tahmini 15 dakika</small></div></div>
+ <button class="mbtn" style="margin-top:auto">Kaliteyi ara</button>
+ <button class="mbtn mav">İsteği yeniden gönder</button>
+</div></div></div><figcaption>İlk parça onay isteği: makine başında tek dokunuşla kaliteye gider, durum anlık görünür.</figcaption></figure></section>
+<section class="sayfa" aria-label="Kalite ve depo ekranları"><figure><div class="cihaz tab"><div class="ekran"><div class="durum"><span>09:12</span><span>Kesesan ağı, %78</span></div><div class="ebas"><div><b>Final ölçüm</b><small><span class="no">L-2612-0041</span>, Bağlantı burcu, Murat Kaya</small></div><div class="sag-u">Numune<br><b style="color:#fff;font-size:17px">3 / 5</b></div></div>
+<div class="eic">
+ <div class="etiket">İç çap Ø12 H7, tampon mastar ve iç mikrometre</div>
+ <div class="buyuk">12,012</div>
+ <div class="bant"><b style="left:0">12,000</b><b style="right:0">12,018</b><span class="m" style="left:66%" data-v="12,012"></span></div>
+ <div class="tus"><button>7</button><button>8</button><button>9</button><button>4</button><button>5</button><button>6</button><button>1</button><button>2</button><button>3</button><button>,</button><button>0</button><button class="yaz">Sil</button></div>
+ <button class="mbtn mav" style="min-height:64px">Kaydet, sonraki numune</button>
+</div></div></div><figcaption>Kaliteci ölçüm girişi: büyük rakam alanı, tolerans bandı ve eldivenle basılabilen tuşlar.</figcaption></figure><figure><div class="cihaz tel"><div class="ekran"><div class="durum"><span>09:12</span><span>Kesesan ağı, %78</span></div><div class="ebas uyari-bas"><div><b>Tolerans dışı</b><small style="color:#fff">İç çap Ø12 H7, numune 3</small></div></div>
+<div class="eic">
+ <div class="buyuk kir" style="font-size:52px">12,021</div>
+ <div style="text-align:center;font-size:15px">Üst sınır 12,018. <b>0,003 mm fazla.</b></div>
+ <div class="kutu-s"><small>Lot</small><span class="no">L-2612-0041</span>, 3.410 adet. Kalite bekleyen durumda kalır, merkez depoya geçemez.</div>
+ <div class="kutu-s"><small>Bildirim</small>Hakan Usta ve Ahmetcan Bey’e gitti, 09:14</div>
+ <button class="mbtn" style="margin-top:auto">Tekrar ölç</button>
+ <button class="mbtn kir">Uygunsuzluk aç</button>
+</div></div></div><figcaption>Tolerans dışı uyarısı: değer kırmızı, lot kilitlenir, ilgililere bildirim gider.</figcaption></figure><figure><div class="cihaz tel"><div class="ekran"><div class="durum"><span>09:12</span><span>Kesesan ağı, %78</span></div><div class="ebas"><div><b>Lot transferi</b><small>Emre Demir, depo</small></div></div>
+<div class="eic">
+ <button class="mbtn mav">Lot barkodunu okut</button>
+ <div class="kutu-s"><small>Lot</small><span class="no">L-2612-0044</span>, Mesafe pimi, final kalite onaylı</div>
+ <div class="ok-y"><div class="kutu"><small>Kaynak</small><b>Kalite Kontrol</b><br>KK-01</div><span aria-hidden="true" style="font-size:20px;color:var(--ikincil)">›</span><div class="kutu" style="border-color:var(--mavi)"><small>Hedef</small><b>Merkez Depo</b><br>MD-02-1</div></div>
+ <div class="etiket">Adet</div>
+ <div class="sayac-k" style="grid-template-columns:52px 1fr 52px"><button>−</button><div class="deger" style="height:56px;font-size:28px">1.200</div><button>+</button></div>
+ <button class="mbtn yes" style="margin-top:auto">Transferi kaydet</button>
+</div></div></div><figcaption>Depo lot transferi: barkodla lot seçilir, kaynak ve hedef raf görünür, adet onaylanır.</figcaption></figure><figure><div class="cihaz tab"><div class="ekran"><div class="durum"><span>09:12</span><span>Kesesan ağı, %78</span></div><div class="ebas"><div><b>Toplama listesi</b><small><span class="no">İRS-2026-3392</span>, Mercedes-Benz Türk, taslak</small></div><div class="sag-u">2 / 4 kalem</div></div>
+<div class="eic">
+ <div class="ilerleme"><i style="width:50%"></i></div>
+ <div class="ksatir" style="--serit:var(--yes)"><span class="tik ok">✓</span><div><b>MD-02-1</b> Mesafe pimi<small><span class="no">L-2612-0017</span>, sipariş 4500812290 / 30</small></div><b>800</b></div>
+ <div class="ksatir" style="--serit:var(--yes)"><span class="tik ok">✓</span><div><b>MD-04-2</b> Bağlantı burcu<small><span class="no">L-2611-0187</span>, en eski lot</small></div><b>600</b></div>
+ <div class="ksatir secik" style="--serit:var(--mavi)"><span class="tik"></span><div><b>MD-04-3</b> Bağlantı burcu<small><span class="no">L-2612-0009</span>, toplanıyor</small></div><b>650</b></div>
+ <div class="ksatir" style="--serit:var(--tur)"><span class="tik"></span><div><b>MD-03-1</b> Hava valfi gövdesi<small><span class="no">L-2612-0004</span>, kısmi sevk</small></div><b>300</b></div>
+ <div style="margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px"><button class="mbtn">Farklı lot seç</button><button class="mbtn yes">Kalemi topladım</button></div>
+</div></div></div><figcaption>Sevkiyat toplama listesi: raf sırasıyla, önce üretilen lot önce; toplanan kalem işaretlenir.</figcaption></figure></section>
+</main>
+<footer class="alt-bilgi" style="text-align:center">Ön tasarım · örnek veri · Webizmo</footer>
+<div class="ekranlar" id="ekranlar"><ul id="ekran-listesi"><li><a href="index.html">Ana ekran</a></li><li><a href="siparisler.html">Sipariş karşılaştırma</a></li><li><a href="planlama.html">Planlama</a></li><li><a href="is-emri.html">İş emirleri</a></li><li><a href="stok.html">Stok ve depo</a></li><li><a href="fason.html">Fason ve satın alma</a></li><li><a href="kalite.html">Kalite</a></li><li><a href="sevkiyat.html">Sevkiyat</a></li><li><a href="asistan.html">Şirket asistanı</a></li><li><a href="mobil.html" aria-current="page">Atölye tableti</a></li><li class="ayir"><a href="../index.html">Rehber: üç seçenek</a></li></ul><button type="button" aria-expanded="false" aria-controls="ekran-listesi">Ekranlar</button></div>
+<script>
+(function(){
+  var app=document.querySelector('.app');
+  try{ if(app && localStorage.getItem('kesesan-menu')==='dar') app.classList.add('dar'); }catch(e){}
+  var d=document.getElementById('daralt');
+  if(d) d.addEventListener('click',function(){ app.classList.toggle('dar'); var dar=app.classList.contains('dar');
+    d.setAttribute('aria-expanded', dar?'false':'true'); try{localStorage.setItem('kesesan-menu', dar?'dar':'genis');}catch(e){} });
+  var ek=document.getElementById('ekranlar');
+  if(ek){ var b=ek.querySelector('button'); b.addEventListener('click',function(){ var a=ek.classList.toggle('acik'); b.setAttribute('aria-expanded',a); }); }
+  document.addEventListener('keydown',function(e){
+    var t=e.target.tagName;
+    if(e.key==='/' && t!=='INPUT' && t!=='TEXTAREA'){ var a=document.getElementById('ara'); if(a){e.preventDefault(); a.focus();} }
+    if(e.key==='Escape'){ if(ek) ek.classList.remove('acik'); document.querySelectorAll('.acilir.acik').forEach(function(x){x.classList.remove('acik');});
+      var dz=document.querySelector('.duzen[data-panel]'); if(dz && t!=='INPUT') dz.classList.add('kapali'); }
+  });
+  /* durum filtresi */
+  document.querySelectorAll('.filtre[data-tablo]').forEach(function(f){
+    var tb=document.getElementById(f.dataset.tablo);
+    f.addEventListener('click',function(e){ var btn=e.target.closest('button'); if(!btn) return;
+      f.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false');}); btn.setAttribute('aria-pressed','true');
+      var v=btn.dataset.f; tb.querySelectorAll('tbody tr').forEach(function(r){
+        var ds=(r.dataset.d||'')+' '+(r.dataset.e||''); r.classList.toggle('gizli', v!=='hepsi' && ds.split(' ').indexOf(v)<0); }); });
+  });
+  /* açılır pencereler, sütun seçici */
+  document.querySelectorAll('.acilir>button').forEach(function(b){ b.addEventListener('click',function(e){ e.stopPropagation(); var p=b.parentNode; var a=p.classList.toggle('acik'); b.setAttribute('aria-expanded',a); }); });
+  document.addEventListener('click',function(e){ if(!e.target.closest('.acilir')) document.querySelectorAll('.acilir.acik').forEach(function(x){x.classList.remove('acik');}); if(ek && !e.target.closest('#ekranlar')) ek.classList.remove('acik'); });
+  document.querySelectorAll('.sutun-sec input[data-col]').forEach(function(c){ c.addEventListener('change',function(){
+    var tb=document.getElementById(c.closest('.sutun-sec').dataset.tablo), n=+c.dataset.col;
+    tb.querySelectorAll('tr').forEach(function(r){ var h=r.children[n]; if(h) h.classList.toggle('gizli',!c.checked); }); }); });
+  /* toplu seçim */
+  document.querySelectorAll('table[data-toplu]').forEach(function(tb){
+    var bar=document.getElementById(tb.dataset.toplu), say=bar.querySelector('[data-say]'), hepsi=tb.querySelector('thead input');
+    function yenile(){ var n=tb.querySelectorAll('tbody tr:not(.gizli) input:checked').length; say.textContent=n; bar.classList.toggle('acik',n>0); }
+    tb.addEventListener('change',function(e){ if(e.target===hepsi){ tb.querySelectorAll('tbody tr:not(.gizli) input[type=checkbox]').forEach(function(c){c.checked=hepsi.checked;}); } yenile(); });
+    tb.addEventListener('click',function(e){ if(e.target.matches('input')) e.stopPropagation(); });
+  });
+  /* satırdan ayrıntı paneli */
+  document.querySelectorAll('table.secilebilir').forEach(function(tb){
+    var dz=tb.closest('.duzen'), hedef=document.getElementById(tb.dataset.panel);
+    function ac(r){ tb.querySelectorAll('tr.secili').forEach(function(x){x.classList.remove('secili');}); r.classList.add('secili');
+      var tpl=document.getElementById('d-'+r.dataset.k); if(hedef){ if(tpl){ hedef.innerHTML=tpl.innerHTML; } else { var th=tb.querySelectorAll('thead th'), h='<section><h3>Satır bilgisi</h3><dl class="kv">';
+        Array.prototype.forEach.call(r.children,function(td,i){ if(td.classList.contains('cb')||!th[i]) return; h+='<dt>'+th[i].textContent+'</dt><dd>'+td.innerHTML+'</dd>'; });
+        hedef.innerHTML=h+'</dl></section><section><div class="eylemler"><button class="btn" type="button">Düzenle <kbd>F2</kbd></button><button class="btn" type="button">Geçmişi göster</button></div></section>'; } } if(dz) dz.classList.remove('kapali'); }
+    tb.querySelectorAll('tbody tr').forEach(function(r){ r.tabIndex=0;
+      r.addEventListener('click',function(e){ if(e.target.closest('a,input,button')) return; ac(r); });
+      r.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key==='F2'){ e.preventDefault(); ac(r);} }); });
+  });
+  document.querySelectorAll('[data-panel-kapat]').forEach(function(b){ b.addEventListener('click',function(){ b.closest('.duzen').classList.add('kapali'); }); });
+})();
+</script>
+</body>
+</html>

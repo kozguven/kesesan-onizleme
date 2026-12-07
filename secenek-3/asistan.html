@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Şirket asistanı, Kesesan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ust">
+  <div class="ust-sira">
+    <a class="marka" href="index.html" aria-label="Kesesan ana ekran"><i aria-hidden="true"></i>Kesesan</a>
+    <nav class="yan" aria-label="Diğer ekranlar"><a href="index.html">Ana ekran</a><a href="stok.html">Stok</a><a href="asistan.html" aria-current="page">Asistan</a><a href="mobil.html">Atölye ekranları</a></nav>
+    <div class="kim"><b>Ahmetcan Bey</b><span class="uzun">, yönetim</span><br><span class="n">08.12.2026 Salı 09:42</span></div>
+  </div>
+  <div class="akis-kutu"><nav class="akis" aria-label="Üretim akışı"><a class="adim dikkat" href="siparisler.html"><span class="ust-sat"><span class="ad">Sipariş</span><span class="say">14</span></span><span class="alt">bugün değişen</span></a><a class="adim dikkat" href="planlama.html"><span class="ust-sat"><span class="ad">Planlama</span><span class="say">6</span></span><span class="alt">onay bekliyor</span></a><a class="adim dur" href="is-emri.html"><span class="ust-sat"><span class="ad">Üretim</span><span class="say">11</span></span><span class="alt">açık iş emri, 1 gecikme</span></a><a class="adim " href="fason.html"><span class="ust-sat"><span class="ad">Fason</span><span class="say">9</span></span><span class="alt">lot dışarıda</span></a><a class="adim dikkat" href="kalite.html"><span class="ust-sat"><span class="ad">Kalite</span><span class="say">5</span></span><span class="alt">kontrol bekliyor</span></a><a class="adim " href="sevkiyat.html"><span class="ust-sat"><span class="ad">Sevkiyat</span><span class="say">7</span></span><span class="alt">bugün sevk önerisi</span></a></nav></div>
+</header>
+<main id="icerik">
+<div class="sayfa-bas">
+  <div>
+    <h1>Şirket asistanı</h1>
+    <p>Program kayıtlarına Türkçe soru sorun. Her cevap dayandığı kayıt numaralarını gösterir; yetkiniz olmayan bilgiyi göstermez. Önerdiği kayıt değişikliği yetkili kişi onaylayınca uygulanır.</p>
+  </div>
+</div>
+
+<div class="izgara ana-yan">
+  <section class="panel">
+    <div class="sohbet">
+      <div class="mesaj ben"><div class="kim-mesaj">Ahmetcan Bey, 09:12</div>Bu hafta termini kaçabilecek Mercedes siparişleri hangileri?</div>
+      <div class="mesaj">
+        <div class="kim-mesaj">Asistan, 09:12</div>
+        <p>Bu hafta (08–14.12) termini olan 6 Mercedes satırından biri risk altında:</p>
+        <div class="tablo-kutu" style="margin:0;padding:0">
+          <table>
+            <thead><tr><th>Satır</th><th>Parça</th><th>Termin</th><th class="n">Kalan</th><th>Neden</th></tr></thead>
+            <tbody>
+              <tr><td class="kod">4500819874 / 20</td><td>Fren hattı bağlantısı</td><td class="n">09.12.2026</td><td class="n">3.100</td><td>TRN-03 duruşta, Ø18 pirinçte 129 kg eksik</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:10px">Kalan 3.100 adedin 1.200'ü TRN-02'ye alınırsa 09.12 akşamı yetişir; TRN-02'deki mesafe pimi işi 10.12'ye kayar, o siparişin termini 22.12 olduğu için sorun çıkmaz.</p>
+        <p style="margin-top:8px"><span class="kaynak">İE-2026-1184, İE-2026-1174, SA-2026-0388, TREX duruş 08.12 08:54</span></p>
+      </div>
+      <div class="mesaj">
+        <div class="kim-mesaj">Asistan, öneri</div>
+        <p><b>Kayıt değişikliği önerisi:</b> İE-2026-1184'ten 1.200 adetlik İE-2026-1184-B açılsın, TRN-02'ye 08.12 16:00 başlangıçla planlansın.</p>
+        <p class="soluk" style="margin-top:6px;font-size:13px">Onaylayacak kişi: Seda Yılmaz (planlama). Onaylanınca işlem kayda geçer.</p>
+        <div class="eylemler" style="margin-top:12px">
+          <button class="dugme" type="button">Reddet</button>
+          <button class="dugme ana" type="button">Seda Yılmaz'ın onayına gönder</button>
+        </div>
+      </div>
+      <div class="mesaj ben"><div class="kim-mesaj">Ahmetcan Bey, 09:15</div>Hava valfi gövdesinde son 3 ayda parça başı marj ne oldu?</div>
+      <div class="mesaj">
+        <div class="kim-mesaj">Asistan, 09:15</div>
+        <p>A 941 220 08 14 için satış fiyatı 2,85 €, ortalama fiili maliyet eylülde 2,04 €, kasımda 2,21 €. Marj %28,4'ten %22,5'e indi. Artışın büyük kısmı AlCuMgPb Ø35 alış fiyatından (6,40 → 7,10 €/kg).</p>
+        <p style="margin-top:8px"><span class="kaynak">SA-2026-0301, SA-2026-0391, İE-2026-1098, İE-2026-1172</span></p>
+      </div>
+    </div>
+    <form class="yaz" onsubmit="return false">
+      <label class="gizli" for="soru">Soru</label>
+      <input id="soru" type="text" placeholder="Örnek: Yıldız Kaplama'da kaç gündür bekleyen iş var?">
+      <button class="dugme ana" type="submit">Sor</button>
+    </form>
+  </section>
+
+  <aside class="izgara" style="align-content:start">
+    <section class="panel" id="gorevler">
+      <div class="panel-bas"><h2>Takip görevleri</h2><button class="dugme kucuk" type="button">Yeni görev</button></div>
+      <ul class="satirlar">
+        <li><div class="sol">Her sabah 08:00'de termini 3 günden az kalan ve hammaddesi eksik iş emirlerini planlamaya e-postala<span class="parca">Planlama, son çalışma 08:00, 2 kayıt</span></div><div class="sag"><span class="d y">Açık</span></div></li>
+        <li><div class="sol">Portal listeleri 09:00'a kadar yüklenmediyse Emre Demir'e hatırlat<span class="parca">Lojistik, her iş günü</span></div><div class="sag"><span class="d y">Açık</span></div></li>
+        <li><div class="sol">Fasonda termini geçen lot olursa satın almaya bildir<span class="parca">Bugün: Bilgin Isıl İşlem</span></div><div class="sag"><span class="d s">Uyardı</span></div></li>
+        <li><div class="sol">Form ile TREX farkı %3'ü geçerse vardiya amirine yaz<span class="parca">Üretim, anlık</span></div><div class="sag"><span class="d s">Uyardı</span></div></li>
+      </ul>
+    </section>
+    <section class="panel">
+      <div class="panel-bas"><h2>Hazır analizler</h2></div>
+      <div class="eylemler">
+        <button class="dugme kucuk" type="button">Gecikme riski</button>
+        <button class="dugme kucuk" type="button">Kapasite</button>
+        <button class="dugme kucuk" type="button">Parça bazında marj</button>
+        <button class="dugme kucuk" type="button">Günlük sipariş özeti</button>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="panel-bas"><h2>Onay geçmişi</h2></div>
+      <ul class="satirlar">
+        <li><div class="sol">İE-2026-1172 adedi 2.400'den 2.000'e<span class="parca">Seda Yılmaz onayladı, 08.12 08:20</span></div></li>
+        <li><div class="sol">L-2612-0033 blokeye alındı<span class="parca">Murat Kaya onayladı, 06.12 14:05</span></div></li>
+      </ul>
+    </section>
+  </aside>
+</div>
+
+</main>
+<footer class="alt-bilgi">Ön tasarım · örnek veri · Webizmo</footer>
+<nav class="sekme-cubugu" aria-label="Tablet menüsü"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Ana ekran</a><a href="stok.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>Stok</a><a class="eylem" href="mobil.html#adet">Adet gir</a><a href="asistan.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Asistan</a><a href="mobil.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M10 18h4"/></svg>Atölye</a></nav>
+<details class="ekranlar"><summary>Ekranlar</summary><nav aria-label="Tüm ekranlar"><a href="index.html">Ana ekran</a><a href="siparisler.html">Portal siparişleri</a><a href="planlama.html">Planlama</a><a href="is-emri.html">İş emri</a><a href="stok.html">Stok ve depo</a><a href="fason.html">Fason ve satın alma</a><a href="kalite.html">Kalite</a><a href="sevkiyat.html">Sevkiyat</a><a href="asistan.html" aria-current="page">Şirket asistanı</a><a href="mobil.html">Atölye ekranları</a><hr><a href="../index.html">Rehbere dön</a></nav></details>
+<script>
+(function () {
+  var k = document.querySelector('.akis-kutu'), a = k && k.querySelector('.adim[aria-current]');
+  if (a && k.scrollWidth > k.clientWidth) k.scrollLeft = a.offsetLeft - (k.clientWidth - a.offsetWidth) / 2;
+})();
+</script>
+</body>
+</html>

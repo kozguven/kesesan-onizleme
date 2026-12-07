@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sevkiyat | Kesesan Üretim Yönetimi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ust">
+<a class="marka" href="index.html"><svg viewBox="0 0 26 26" aria-hidden="true"><polygon points="13,1.5 23,7.25 23,18.75 13,24.5 3,18.75 3,7.25" fill="none" stroke="#B8860B" stroke-width="2"/><circle cx="13" cy="13" r="4.6" fill="none" stroke="#F4F1EA" stroke-width="1.8"/></svg>Kesesan</a>
+<nav class="moduller" aria-label="Modüller"><a href="index.html">Ana ekran</a><a href="siparisler.html">Siparişler</a><a href="planlama.html">Planlama</a><a href="is-emri.html">İş emri</a><a href="stok.html">Stok</a><a href="fason.html">Fason</a><a href="kalite.html">Kalite</a><a href="sevkiyat.html" aria-current="page">Sevkiyat</a><a href="asistan.html">Asistan</a><a href="mobil.html">Tablet</a></nav>
+<div class="oturum"><span class="tarih">08.12.2026</span><span class="ad-soyad"><b>Ahmetcan Bey</b>, yönetim</span><span class="bas-harf" aria-hidden="true">A</span></div>
+</header>
+<div class="duzen">
+<main class="is-alani" id="icerik">
+<div class="baslik-satir">
+ <div><h1>Günlük sevk önerisi</h1><p>Açık sipariş, termin ve merkez depo stoğundan hesaplandı. Önce üretilen lot önce gider.</p></div>
+ <div class="eylemler"><button class="dugme ince" type="button">Toplama listesi yazdır</button><button class="dugme ana" type="button">Seçilenler için irsaliye hazırla</button></div>
+</div>
+
+<section class="foy" aria-labelledby="h-one">
+ <div class="foy-bas"><h2 id="h-one">Sevk önerisi, 08.12.2026</h2><span class="ikincil kucuk">Emre Demir onaylar</span></div>
+ <div class="tablo-kutu"><table>
+  <thead><tr><th><span class="gizli">Seç</span></th><th>Müşteri</th><th>Sipariş / satır</th><th>Parça</th><th class="say">Açık</th><th>Termin</th><th class="say">Önerilen</th><th>Lot (önce üretilen)</th></tr></thead>
+  <tbody>
+   <tr><td><input type="checkbox" checked aria-label="Bağlantı burcu sevkini seç" style="width:22px;min-height:22px"></td><td>Mercedes-Benz Türk</td><td class="mono nw">4500817231 / 30</td><td>Bağlantı burcu</td><td class="say">2.400</td><td class="nw">09.12</td><td class="say">2.400</td><td class="mono nw">L-2611-0187</td></tr>
+   <tr><td><input type="checkbox" checked aria-label="Hava valfi gövdesi sevkini seç" style="width:22px;min-height:22px"></td><td>Mercedes-Benz Türk</td><td class="mono nw">4500812290 / 10</td><td>Hava valfi gövdesi</td><td class="say">1.600</td><td class="nw">10.12</td><td class="say">800 <span class="ikincil kucuk">kısmi</span></td><td class="mono nw">L-2611-0192</td></tr>
+   <tr class="secili"><td><input type="checkbox" checked aria-label="Mesafe pimi sevkini seç" style="width:22px;min-height:22px"></td><td>Mercedes-Benz Türk</td><td class="mono nw">4500812290 / 30</td><td>Mesafe pimi</td><td class="say">7.000</td><td class="nw">12.12</td><td class="say">2.000 <span class="ikincil kucuk">kısmi</span></td><td class="mono nw"><a href="#fifo">L-2609-0031, L-2612-0021</a></td></tr>
+   <tr><td><input type="checkbox" aria-label="Hortum nipeli sevkini seç" style="width:22px;min-height:22px"></td><td>Daimler Truck</td><td class="mono nw">5500234418 / 10</td><td>Hortum nipeli</td><td class="say">4.500</td><td class="nw">11.12</td><td class="say">1.500 <span class="ikincil kucuk">kısmi</span></td><td class="mono nw">L-2612-0009</td></tr>
+   <tr><td><input type="checkbox" aria-label="Rakor gövdesi sevkini seç" style="width:22px;min-height:22px"></td><td>MAN Türkiye</td><td class="mono nw">KSN-MAN-000412</td><td>Rakor gövdesi</td><td class="say">2.500</td><td class="nw">14.12</td><td class="say">1.000 <span class="ikincil kucuk">kısmi</span></td><td class="mono nw">L-2612-0017</td></tr>
+  </tbody></table></div>
+ <div class="foy-ic kucuk ikincil">Daimler satırında 700 adet mutabakat bekliyor; öneri yalnız kesin açık miktardan yapıldı. Kalite bekleyen bağlantı burcu lotu (L-2612-0058) öneriye girmez.</div>
+</section>
+
+<div class="izgara alt-bosluk">
+ <section class="foy s5" aria-labelledby="h-fifo" id="fifo">
+  <div class="foy-bas"><h2 id="h-fifo">Lot seçimi, mesafe pimi</h2><span class="ikincil kucuk">2.000 adet</span></div>
+  <div class="tablo-kutu"><table>
+   <thead><tr><th>Lot</th><th>Üretim</th><th>Raf</th><th class="say">Serbest</th><th class="say">Alınan</th></tr></thead>
+   <tbody>
+    <tr class="secili"><td class="mono nw">L-2609-0031</td><td class="nw">25.09.2026</td><td class="mono">MD-B-01</td><td class="say">600</td><td class="say"><b>600</b></td></tr>
+    <tr class="secili"><td class="mono nw">L-2612-0021</td><td class="nw">03.12.2026</td><td class="mono">MD-B-03</td><td class="say">2.000</td><td class="say"><b>1.400</b></td></tr>
+    <tr><td class="mono nw">L-2612-0052</td><td class="nw">Fasonda</td><td class="mono">-</td><td class="say">-</td><td class="say">0</td></tr>
+   </tbody></table></div>
+  <div class="foy-ic"><button class="dugme kucuk ince" type="button">Başka lot seç</button><p class="kucuk ikincil" style="margin:8px 0 0">Sıra dışı lot seçimi gerekçe ister ve kayda geçer.</p></div>
+ </section>
+
+ <section class="foy s7" aria-labelledby="h-irs">
+  <div class="foy-bas"><h2 id="h-irs">İrsaliye taslağı</h2><span class="durum d-bekle">Kesilmedi</span></div>
+  <div class="foy-ic">
+   <dl class="antet kucuk" style="--kol:4">
+    <div><dt>İrsaliye no</dt><dd>İRS-2026-0878</dd></div>
+    <div class="genis ad"><dt>Alıcı</dt><dd>Mercedes-Benz Türk, Hoşdere</dd></div>
+    <div><dt>Sevk tarihi</dt><dd>08.12.2026</dd></div>
+    <div><dt>Araç</dt><dd>34 KSN 418</dd></div>
+    <div><dt>Kalem</dt><dd>3</dd></div>
+    <div><dt>Koli</dt><dd>26</dd></div>
+    <div><dt>Brüt</dt><dd>212 kg</dd></div>
+   </dl>
+   <div class="tablo-kutu" style="margin-top:12px"><table>
+    <thead><tr><th>Parça no</th><th>Sipariş</th><th class="say">Adet</th><th>Lot</th></tr></thead>
+    <tbody>
+     <tr><td class="mono nw">A 941 990 12 01</td><td class="mono nw">4500817231/30</td><td class="say">2.400</td><td class="mono nw">L-2611-0187</td></tr>
+     <tr><td class="mono nw">A 941 220 08 14</td><td class="mono nw">4500812290/10</td><td class="say">800</td><td class="mono nw">L-2611-0192</td></tr>
+     <tr><td class="mono nw">A 960 421 03 77</td><td class="mono nw">4500812290/30</td><td class="say">2.000</td><td class="mono nw">L-2609-0031, L-2612-0021</td></tr>
+    </tbody></table></div>
+   <div class="eylemler" style="margin-top:12px"><button class="dugme pirinc" type="button">İrsaliyeyi kes</button><button class="dugme ince" type="button">Önizle</button></div>
+  </div>
+ </section>
+
+ <section class="foy s6" aria-labelledby="h-dia" id="dia">
+  <div class="foy-bas"><h2 id="h-dia">DİA aktarımı</h2><span class="ikincil kucuk">Cari ve sevk bilgisi</span></div>
+  <div class="tablo-kutu"><table>
+   <thead><tr><th>İrsaliye</th><th>Müşteri</th><th>Aktarım</th><th>Durum</th></tr></thead>
+   <tbody>
+    <tr><td class="mono nw">İRS-2026-0878</td><td>Mercedes-Benz Türk</td><td class="nw">İrsaliye kesilince</td><td><span class="durum d-ayni">Bekliyor</span></td></tr>
+    <tr><td class="mono nw">İRS-2026-0874</td><td>Mercedes-Benz Türk</td><td class="nw">07.12 17:02</td><td><span class="durum d-ok">DİA'da, fatura kesildi</span></td></tr>
+    <tr><td class="mono nw">İRS-2026-0871</td><td>Daimler Truck</td><td class="nw">07.12 16:40</td><td><span class="durum d-ok">DİA'da</span></td></tr>
+    <tr><td class="mono nw">İRS-2026-0869</td><td>Mercedes-Benz Türk</td><td class="nw">06.12 11:15</td><td><span class="durum d-ok">Cari kodu düzeltildi, aktarıldı</span></td></tr>
+   </tbody></table></div>
+ </section>
+
+ <section class="foy s6" aria-labelledby="h-epo">
+  <div class="foy-bas"><h2 id="h-epo">Müşteriye sevk bildirimi</h2><span class="ikincil kucuk">İrsaliye kesilince gönderilir</span></div>
+  <div class="foy-ic eposta">
+   <p><span class="ikincil">Kime</span> Mercedes-Benz Türk mal kabul (kayıtlı adres)</p>
+   <p><span class="ikincil">Konu</span> Kesesan sevk bildirimi, İRS-2026-0878, 08.12.2026</p>
+   <div class="eposta-govde">
+    <p>Bugün 34 KSN 418 plakalı araçla 3 kalem, 26 koli sevk edilmiştir:</p>
+    <p class="mono kucuk" style="white-space:normal">A 941 990 12 01, 2.400 adet, sipariş 4500817231/30<br>A 941 220 08 14, 800 adet, sipariş 4500812290/10<br>A 960 421 03 77, 2.000 adet, sipariş 4500812290/30</p>
+    <p style="margin:0">İrsaliye PDF'i ektedir. Kesesan Lojistik, Emre Demir</p>
+   </div>
+  </div>
+ </section>
+</div>
+
+<section class="foy" aria-labelledby="h-iz" id="iz">
+ <div class="foy-bas"><h2 id="h-iz">İzlenebilirlik</h2>
+  <form class="iz-ara" role="search" onsubmit="return false"><label for="izno" class="gizli">Lot, iş emri ya da irsaliye no</label><input id="izno" value="L-2611-0187" class="mono"><button class="dugme kucuk ana" type="submit">İzi göster</button></form></div>
+ <div class="foy-ic">
+  <ol class="iz-zincir">
+   <li><span class="ikincil">Hammadde lotu</span><b>L-2611-0140</b><span>Sarbak Metal, CuZn39Pb3 Ø22, sertifika 3.1</span></li>
+   <li><span class="ikincil">İş emri</span><b>İE-2026-1149</b><span>TRN-02, 18-21.11, Hakan Usta</span></li>
+   <li><span class="ikincil">Mamul lotu</span><b>L-2611-0187</b><span>2.400 adet, final kontrol 24.11, Murat Kaya</span></li>
+   <li><span class="ikincil">İrsaliye</span><b>İRS-2026-0878</b><span>08.12, taslak</span></li>
+   <li><span class="ikincil">Sipariş</span><b>4500817231 / 30</b><span>Mercedes-Benz Türk</span></li>
+  </ol>
+  <p class="kucuk ikincil" style="margin:12px 0 0">Zincir iki yönde okunur: müşteri şikâyetinde irsaliyeden hammadde sertifikasına, hammadde sorununda lottan etkilenen sevklere.</p>
+ </div>
+</section>
+</main>
+<aside class="baglam" aria-label="Bağlam"><h2>Bugünkü sevk</h2>
+<ul>
+<li><a href="#" aria-current="true">Öneri <span class="sayi">5</span></a></li>
+<li><a href="#">Toplanıyor <span class="sayi">2</span></a></li>
+<li><a href="#">İrsaliyesi kesildi <span class="sayi">1</span></a></li>
+</ul>
+<h2>DİA aktarımı</h2>
+<ul>
+<li><a href="#dia">Bekleyen <span class="sayi">1</span></a></li>
+<li><a href="#dia">Hatalı <span class="sayi">0</span></a></li>
+</ul>
+<div class="not"><p>İrsaliye Kesesan'da kesilir. Cari ve sevk bilgisi DİA'ya gider, fatura DİA'da kesilir.</p></div>
+</aside>
+<footer class="altbilgi">Ön tasarım · örnek veri · Webizmo</footer>
+</div>
+<details class="ekranlar"><summary>Ekranlar</summary><nav aria-label="Tüm ekranlar"><a href="index.html">Ana ekran</a><a href="siparisler.html">Siparişler</a><a href="planlama.html">Planlama</a><a href="is-emri.html">İş emri</a><a href="stok.html">Stok</a><a href="fason.html">Fason</a><a href="kalite.html">Kalite</a><a href="sevkiyat.html" aria-current="page">Sevkiyat</a><a href="asistan.html">Asistan</a><a href="mobil.html">Tablet</a><hr><a href="../index.html">Seçenekler rehberi</a></nav></details>
+</body>
+</html>

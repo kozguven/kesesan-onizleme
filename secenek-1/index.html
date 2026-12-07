@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ana ekran | Kesesan Üretim Yönetimi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ust">
+<a class="marka" href="index.html"><svg viewBox="0 0 26 26" aria-hidden="true"><polygon points="13,1.5 23,7.25 23,18.75 13,24.5 3,18.75 3,7.25" fill="none" stroke="#B8860B" stroke-width="2"/><circle cx="13" cy="13" r="4.6" fill="none" stroke="#F4F1EA" stroke-width="1.8"/></svg>Kesesan</a>
+<nav class="moduller" aria-label="Modüller"><a href="index.html" aria-current="page">Ana ekran</a><a href="siparisler.html">Siparişler</a><a href="planlama.html">Planlama</a><a href="is-emri.html">İş emri</a><a href="stok.html">Stok</a><a href="fason.html">Fason</a><a href="kalite.html">Kalite</a><a href="sevkiyat.html">Sevkiyat</a><a href="asistan.html">Asistan</a><a href="mobil.html">Tablet</a></nav>
+<div class="oturum"><span class="tarih">08.12.2026</span><span class="ad-soyad"><b>Ahmetcan Bey</b>, yönetim</span><span class="bas-harf" aria-hidden="true">A</span></div>
+</header>
+<div class="duzen">
+<main class="is-alani" id="icerik">
+<div class="baslik-satir">
+ <div><h1>Bugünün durumu</h1><p>Sabah portal yüklemelerine ve TREX'in 08:15 okumasına göre.</p></div>
+ <div class="eylemler"><a class="dugme ince" href="asistan.html">Asistana sor</a><a class="dugme ana" href="siparisler.html">Siparişleri karşılaştır</a></div>
+</div>
+
+<div class="serit" role="list">
+ <a role="listitem" href="siparisler.html"><span class="etiket">Bugün değişen sipariş satırı</span><span class="deger">7</span><span class="alt">9 satır yüklendi</span></a>
+ <a role="listitem" href="siparisler.html"><span class="etiket">Termini kayan</span><span class="deger">1</span><span class="alt">Mercedes, 5 gün ileri</span></a>
+ <a role="listitem" class="pas" href="siparisler.html#mutabakat"><span class="etiket">Mutabakat bekliyor</span><span class="deger">1</span><span class="alt">Emre Demir'in listesinde</span></a>
+ <a role="listitem" class="pas" href="planlama.html"><span class="etiket">Geciken iş emri</span><span class="deger">2</span><span class="alt">Biri hammadde bekliyor</span></a>
+ <a role="listitem" href="fason.html"><span class="etiket">Fasonda bekleyen</span><span class="deger">4</span><span class="alt">10.400 adet, 3 fasoncu</span></a>
+ <a role="listitem" href="sevkiyat.html"><span class="etiket">Bugünkü sevk önerisi</span><span class="deger">5</span><span class="alt">3 müşteri, 4 kısmi</span></a>
+</div>
+
+<div class="izgara">
+ <section class="foy s7" aria-labelledby="h-deg">
+  <div class="foy-bas"><h2 id="h-deg">Bugün değişen siparişler</h2><a class="dugme kucuk ince" href="siparisler.html">Tüm karşılaştırma</a></div>
+  <div class="tablo-kutu"><table>
+   <thead><tr><th>Sipariş / satır</th><th>Parça</th><th>Değişiklik</th><th class="say">Dün</th><th class="say">Bugün</th></tr></thead>
+   <tbody>
+    <tr><td class="mono nw">4500817231 / 10</td><td>Bağlantı burcu</td><td><span class="durum d-adet">Adet değişti</span></td><td class="say">4.000</td><td class="say">6.000</td></tr>
+    <tr><td class="mono nw">4500817231 / 20</td><td>Fren hattı bağlantısı</td><td><span class="durum d-termin">Termin kaydı</span></td><td class="say">18.12</td><td class="say">23.12</td></tr>
+    <tr><td class="mono nw">4500819874 / 10</td><td>Özel saplama M10</td><td><span class="durum d-yeni">Yeni</span></td><td class="say">-</td><td class="say">3.000</td></tr>
+    <tr><td class="mono nw">4500812290 / 10</td><td>Hava valfi gövdesi</td><td><span class="durum d-ok">Eşleşti</span></td><td class="say">2.400</td><td class="say">1.600</td></tr>
+    <tr><td class="mono nw">4500812290 / 30</td><td>Mesafe pimi</td><td><span class="durum d-iptal">Gerçek azaltma</span></td><td class="say">10.000</td><td class="say">7.000</td></tr>
+    <tr id="mutabakat"><td class="mono nw">5500234418 / 10</td><td>Hortum nipeli</td><td><span class="durum d-bekle">Mutabakat bekliyor</span></td><td class="say">5.000</td><td class="say">4.500</td></tr>
+    <tr><td class="mono nw">KSN-MAN-000413</td><td>Sensör tutucu</td><td><span class="durum d-iptal">İptal</span></td><td class="say">600</td><td class="say">0</td></tr>
+   </tbody></table></div>
+ </section>
+
+ <section class="foy s5" aria-labelledby="h-ozet">
+  <div class="foy-bas"><h2 id="h-ozet">Asistanın günlük özeti</h2><span class="ikincil">08:20'de hazırlandı</span></div>
+  <div class="foy-ic">
+   <div class="asistan-not">
+    <p>Mercedes bağlantı burcunda adet 4.000'den 6.000'e çıktı. Mamul ve devam eden üretim düşülünce <b>2.000 adet</b> açık kalıyor; Seda Hanım'ın onayına ek iş emri taslağı düştü <a class="kaynak" href="planlama.html">İE-2026-1190</a>.</p>
+    <p>Özel saplama M10 için 42CrMo4 Ø12 çubuk eksik: 290 kg gerekiyor, depoda 85 kg var. Sarbak Metal'in termini 11.12 <a class="kaynak" href="fason.html">SAS-2026-0318</a>.</p>
+    <p>Daimler hortum nipelinde portal adedi 500 düştü ama dün 1.200 sevk ettik. Portal henüz güncellenmemiş olabilir; satır mutabakatta, stoktan iki kez düşülmedi <a class="kaynak" href="siparisler.html#mutabakat">5500234418/10</a>.</p>
+    <p style="margin:0">MAN sensör tutucu iptal edildi; <a class="kaynak" href="is-emri.html">İE-2026-1187</a> 140 adette durdu, 1.4305 çubuğun 62 kg'ı kullanılmadı.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="foy s7" aria-labelledby="h-gec">
+  <div class="foy-bas"><h2 id="h-gec">Geciken ve riskli iş emirleri</h2><a class="dugme kucuk ince" href="planlama.html">Plana git</a></div>
+  <ul class="liste">
+   <li><div class="sol"><span class="parca"><span class="no">A 941 431 55 12</span><span class="rev">Rev C</span><span class="adi">Fren hattı bağlantısı</span></span>
+     <span class="ikincil" style="margin-top:6px"><a href="is-emri.html" class="mono">İE-2026-1185</a>, TRN-03, 3.860 / 5.000 adet. Termin 10.12, 1 gün geride.</span></div>
+     <span class="durum d-uyari">Gecikiyor</span></li>
+   <li><div class="sol"><span class="parca"><span class="no">A 000 990 47 05</span><span class="rev">Rev A</span><span class="adi">Özel saplama M10</span></span>
+     <span class="ikincil" style="margin-top:6px"><a href="is-emri.html" class="mono">İE-2026-1178</a>, CNC-05. 42CrMo4 Ø12 çubuk eksik, başlayamadı.</span></div>
+     <span class="durum d-uyari">Hammadde eksik</span></li>
+   <li><div class="sol"><span class="parca"><span class="no">A 941 220 08 14</span><span class="rev">Rev B</span><span class="adi">Hava valfi gövdesi</span></span>
+     <span class="ikincil" style="margin-top:6px"><a href="kalite.html" class="mono">İE-2026-1174</a>, CNC-03. İlk parça Murat Kaya'nın onayında, seri üretim kilitli.</span></div>
+     <span class="durum d-bekle">İlk parça onayı</span></li>
+  </ul>
+ </section>
+
+ <section class="foy s5" aria-labelledby="h-mak">
+  <div class="foy-bas"><h2 id="h-mak">Makine yükü ve TREX verimi</h2><span class="ikincil">Bu hafta</span></div>
+  <div class="foy-ic">
+   <div class="yuk"><span class="ikincil kucuk">Makine</span><span></span><span class="deg ikincil kucuk">Yük</span><span class="deg ikincil kucuk">Verim</span>
+    <span class="m">CNC-01</span><span class="cubuk"><i style="width:72%"></i></span><span class="deg">%72</span><span class="deg">84</span>
+    <span class="m">CNC-03</span><span class="cubuk"><i style="width:88%"></i></span><span class="deg">%88</span><span class="deg">61</span>
+    <span class="m">CNC-04</span><span class="cubuk"><i style="width:64%"></i></span><span class="deg">%64</span><span class="deg">79</span>
+    <span class="m">CNC-05</span><span class="cubuk asim"><i style="width:100%"></i></span><span class="deg pas">%112</span><span class="deg">-</span>
+    <span class="m">CNC-06</span><span class="cubuk bos"><i style="width:18%"></i></span><span class="deg">%18</span><span class="deg">40</span>
+    <span class="m">TRN-01</span><span class="cubuk"><i style="width:81%"></i></span><span class="deg">%81</span><span class="deg">88</span>
+    <span class="m">TRN-02</span><span class="cubuk"><i style="width:94%"></i></span><span class="deg">%94</span><span class="deg">91</span>
+    <span class="m">TRN-03</span><span class="cubuk asim"><i style="width:100%"></i></span><span class="deg pas">%106</span><span class="deg">77</span>
+   </div>
+   <p class="kucuk ikincil" style="margin:12px 0 0">Yük, planlanan saatin vardiya kapasitesine oranı; verim TREX'ten okunur. CNC-03'te dün 2 saat 40 dakika takım değişimi duruşu var.</p>
+  </div>
+ </section>
+
+ <section class="foy s6" aria-labelledby="h-fas">
+  <div class="foy-bas"><h2 id="h-fas">Fasonda bekleyen</h2><a class="dugme kucuk ince" href="fason.html">Fason listesi</a></div>
+  <div class="tablo-kutu"><table>
+   <thead><tr><th>Fasoncu</th><th>Parça</th><th>İşlem</th><th class="say">Kalan</th><th>Dönüş</th></tr></thead>
+   <tbody>
+    <tr><td>Yıldız Kaplama</td><td>Rakor gövdesi</td><td>Çinko-nikel K1</td><td class="say">1.500</td><td class="nw">09.12</td></tr>
+    <tr><td>Yıldız Kaplama</td><td>Özel saplama M10</td><td>Çinko-nikel K0</td><td class="say">1.800</td><td class="nw pas">07.12, 1 gün geçti</td></tr>
+    <tr><td>Bilgin Isıl İşlem</td><td>Özel saplama M10</td><td>Islah</td><td class="say">1.200</td><td class="nw">10.12</td></tr>
+    <tr><td>Özdemir Taşlama</td><td>Mesafe pimi</td><td>Puntasız taşlama</td><td class="say">5.900</td><td class="nw">11.12</td></tr>
+   </tbody></table></div>
+ </section>
+
+ <section class="foy s6" aria-labelledby="h-sev">
+  <div class="foy-bas"><h2 id="h-sev">Bugünkü sevk önerisi</h2><a class="dugme kucuk pirinc" href="sevkiyat.html">Sevki hazırla</a></div>
+  <div class="tablo-kutu"><table>
+   <thead><tr><th>Müşteri</th><th>Parça</th><th class="say">Önerilen</th><th>Lot</th><th>Termin</th></tr></thead>
+   <tbody>
+    <tr><td>Mercedes-Benz Türk</td><td>Bağlantı burcu</td><td class="say">2.400</td><td class="mono nw">L-2611-0187</td><td class="nw">09.12</td></tr>
+    <tr><td>Mercedes-Benz Türk</td><td>Hava valfi gövdesi</td><td class="say">800 <span class="ikincil kucuk">kısmi</span></td><td class="mono nw">L-2611-0192</td><td class="nw">10.12</td></tr>
+    <tr><td>Daimler Truck</td><td>Hortum nipeli</td><td class="say">1.500 <span class="ikincil kucuk">kısmi</span></td><td class="mono nw">L-2612-0009</td><td class="nw">11.12</td></tr>
+    <tr><td>MAN Türkiye</td><td>Rakor gövdesi</td><td class="say">1.000 <span class="ikincil kucuk">kısmi</span></td><td class="mono nw">L-2612-0017</td><td class="nw">14.12</td></tr>
+    <tr><td>Mercedes-Benz Türk</td><td>Mesafe pimi</td><td class="say">2.000 <span class="ikincil kucuk">kısmi</span></td><td class="mono nw">L-2609-0031 +1</td><td class="nw">12.12</td></tr>
+   </tbody></table></div>
+ </section>
+</div>
+</main>
+<aside class="baglam" aria-label="Bağlam"><h2>Bugün bakılacaklar</h2>
+<ul>
+<li><a href="siparisler.html">Sipariş değişiklikleri <span class="sayi">7</span></a></li>
+<li><a href="siparisler.html#mutabakat">Mutabakat bekleyen <span class="sayi">1</span></a></li>
+<li><a href="planlama.html">Planlama onayı bekleyen <span class="sayi">2</span></a></li>
+<li><a href="kalite.html">İlk parça onayı <span class="sayi">1</span></a></li>
+<li><a href="sevkiyat.html">Sevk önerisi <span class="sayi">5</span></a></li>
+</ul>
+<h2>Son portal yüklemeleri</h2>
+<ul>
+<li><span>Mercedes SAP <span class="sayi">07:42</span></span></li>
+<li><span>Daimler EDIWEB <span class="sayi">07:48</span></span></li>
+<li><span>MAN listesi <span class="sayi">07:55</span></span></li>
+</ul>
+<div class="not"><p>Yüklemeleri Seda Yılmaz yaptı. MAN listesinde sipariş no olmadığı için satır kimliğini sistem verdi.</p></div>
+</aside>
+<footer class="altbilgi">Ön tasarım · örnek veri · Webizmo</footer>
+</div>
+<details class="ekranlar"><summary>Ekranlar</summary><nav aria-label="Tüm ekranlar"><a href="index.html" aria-current="page">Ana ekran</a><a href="siparisler.html">Siparişler</a><a href="planlama.html">Planlama</a><a href="is-emri.html">İş emri</a><a href="stok.html">Stok</a><a href="fason.html">Fason</a><a href="kalite.html">Kalite</a><a href="sevkiyat.html">Sevkiyat</a><a href="asistan.html">Asistan</a><a href="mobil.html">Tablet</a><hr><a href="../index.html">Seçenekler rehberi</a></nav></details>
+</body>
+</html>

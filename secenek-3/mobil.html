@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Atölye ekranları, Kesesan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ust">
+  <div class="ust-sira">
+    <a class="marka" href="index.html" aria-label="Kesesan ana ekran"><i aria-hidden="true"></i>Kesesan</a>
+    <nav class="yan" aria-label="Diğer ekranlar"><a href="index.html">Ana ekran</a><a href="stok.html">Stok</a><a href="asistan.html">Asistan</a><a href="mobil.html" aria-current="page">Atölye ekranları</a></nav>
+    <div class="kim"><b>Ahmetcan Bey</b><span class="uzun">, yönetim</span><br><span class="n">08.12.2026 Salı 09:42</span></div>
+  </div>
+  <div class="akis-kutu"><nav class="akis" aria-label="Üretim akışı"><a class="adim dikkat" href="siparisler.html"><span class="ust-sat"><span class="ad">Sipariş</span><span class="say">14</span></span><span class="alt">bugün değişen</span></a><a class="adim dikkat" href="planlama.html"><span class="ust-sat"><span class="ad">Planlama</span><span class="say">6</span></span><span class="alt">onay bekliyor</span></a><a class="adim dur" href="is-emri.html"><span class="ust-sat"><span class="ad">Üretim</span><span class="say">11</span></span><span class="alt">açık iş emri, 1 gecikme</span></a><a class="adim " href="fason.html"><span class="ust-sat"><span class="ad">Fason</span><span class="say">9</span></span><span class="alt">lot dışarıda</span></a><a class="adim dikkat" href="kalite.html"><span class="ust-sat"><span class="ad">Kalite</span><span class="say">5</span></span><span class="alt">kontrol bekliyor</span></a><a class="adim " href="sevkiyat.html"><span class="ust-sat"><span class="ad">Sevkiyat</span><span class="say">7</span></span><span class="alt">bugün sevk önerisi</span></a></nav></div>
+</header>
+<main id="icerik">
+<div class="sayfa-bas">
+  <div>
+    <h1>Atölye ekranları</h1>
+    <p>Operatör, kaliteci ve depo aynı programı tabletten ya da telefondan tarayıcıyla açar. Kurulum yok; eldivenle basılabilecek büyüklükte düğmeler, ölçümde büyük rakam tuş takımı.</p>
+  </div>
+  <div class="eylemler"><button class="dugme" type="button" onclick="window.print()">PDF olarak yazdır</button></div>
+</div>
+
+<section class="cihaz-grup" aria-label="Operatör ekranları">
+  <p class="sira-bas"><b>Operatör</b>giriş, iş listesi, adet ve ilk parça</p>
+  <div class="cihaz-sira">
+
+    <figure class="cihaz" id="giris">
+      <div class="cerceve"><div class="ekran">
+        <div class="durum-cubugu"><span>07:58</span><span>TRN hattı tableti</span></div>
+        <div class="e-bas"><h2>Kesesan</h2><span class="soluk">Vardiya 08–16</span></div>
+        <div class="e-govde">
+          <div class="kullanici">
+            <button type="button" class="secili">Hakan Usta<small>CNC vardiya amiri</small></button>
+            <button type="button">Serkan Öztürk<small>Operatör, TRN</small></button>
+            <button type="button">Murat Kaya<small>Kalite</small></button>
+            <button type="button">Emre Demir<small>Depo, lojistik</small></button>
+          </div>
+          <p class="soluk" style="text-align:center;font-size:14px">Hakan Usta, PIN kodunuzu girin</p>
+          <div class="pin" aria-label="4 haneden 2'si girildi"><i class="dolu"></i><i class="dolu"></i><i></i><i></i></div>
+          <div class="tus-takimi">
+            <button type="button">1</button><button type="button">2</button><button type="button">3</button>
+            <button type="button">4</button><button type="button">5</button><button type="button">6</button>
+            <button type="button">7</button><button type="button">8</button><button type="button">9</button>
+            <button type="button" class="sil">Vazgeç</button><button type="button">0</button><button type="button" class="sil">Sil</button>
+          </div>
+        </div>
+      </div></div>
+      <figcaption><b>Giriş.</b> Ortak tablette kişi seçilir, 4 haneli PIN ile girilir; her kayıt bu kişiye yazılır.</figcaption>
+    </figure>
+
+    <figure class="cihaz" id="liste">
+      <div class="cerceve"><div class="ekran">
+        <div class="durum-cubugu"><span>08:02</span><span>Hakan Usta</span></div>
+        <div class="e-bas"><h2>İş emirlerim</h2><span class="soluk">3 iş, 2 makine</span></div>
+        <div class="e-govde">
+          <div class="t-kart secili">
+            <div class="t-satir"><span class="makine-ad">TRN-01</span><span class="d y">Çalışıyor</span></div>
+            <div style="margin:6px 0 2px;font-weight:600">İE-2026-1171, Bağlantı burcu</div>
+            <div class="soluk" style="font-size:14px">A 941 990 12 01, termin 19.12</div>
+            <div class="t-satir" style="margin-top:10px"><span class="buyuk-sayi" style="font-size:28px">3.420</span><span class="soluk n">/ 6.000</span></div>
+            <div class="ilerleme" style="margin-top:6px"><i style="width:57%"></i></div>
+          </div>
+          <div class="t-kart">
+            <div class="t-satir"><span class="makine-ad">TRN-03</span><span class="d k">Duruş 48 dk</span></div>
+            <div style="margin:6px 0 2px;font-weight:600">İE-2026-1184, Fren hattı bağlantısı</div>
+            <div class="soluk" style="font-size:14px">termin 09.12, kalan 3.100</div>
+          </div>
+          <div class="t-kart">
+            <div class="t-satir"><span class="makine-ad">TRN-01</span><span class="d m">Sırada</span></div>
+            <div style="margin:6px 0 2px;font-weight:600">İE-2026-1187, Bağlantı burcu</div>
+            <div class="soluk" style="font-size:14px">5.420 adet, başlangıç 10.12</div>
+          </div>
+        </div>
+        <div class="e-alt"><button class="t-dugme" type="button">Duruş bildir</button><button class="t-dugme ana" type="button">Adet gir</button></div>
+      </div></div>
+      <figcaption><b>İş emri listesi.</b> Operatörün makineleri, canlı durum ışığı TREX'ten; seçili iş sarı çerçeveli.</figcaption>
+    </figure>
+
+    <figure class="cihaz" id="adet">
+      <div class="cerceve"><div class="ekran">
+        <div class="durum-cubugu"><span>15:52</span><span>Hakan Usta</span></div>
+        <div class="e-bas"><h2>İE-2026-1171</h2><span class="soluk">TRN-01, 08–16</span></div>
+        <div class="e-govde">
+          <div class="izgara" style="grid-template-columns:1fr 1fr;gap:8px">
+            <div class="t-kart"><span class="soluk" style="font-size:13px">Sağlam adet, form</span><div class="buyuk-sayi">780</div></div>
+            <div class="t-kart" style="background:var(--panel-2)"><span class="soluk" style="font-size:13px">TREX sayacı</span><div class="buyuk-sayi soluk">782</div></div>
+          </div>
+          <div class="t-satir" style="gap:8px">
+            <button class="t-dugme" type="button">+10</button><button class="t-dugme" type="button">+50</button><button class="t-dugme" type="button">+100</button><button class="t-dugme" type="button">Sil</button>
+          </div>
+          <div>
+            <div class="t-satir" style="margin-bottom:6px"><span style="font-weight:600">Hurda</span><span class="soluk" style="font-size:13px">fark +2, sınır içinde</span></div>
+            <div class="adim-sayac"><button type="button" aria-label="Azalt">−</button><output class="buyuk-sayi" style="font-size:32px">1</output><button type="button" aria-label="Artır">+</button></div>
+          </div>
+          <div class="kullanici" style="grid-template-columns:repeat(3,1fr)">
+            <button type="button" class="secili">Ölçü</button><button type="button">Çapak</button><button type="button">Ayar parçası</button>
+          </div>
+        </div>
+        <div class="e-alt"><button class="t-dugme ana" type="button">Kaydet, vardiyayı kapat</button></div>
+      </div></div>
+      <figcaption><b>Üretim adedi ve fire.</b> Esas adet personel formundan; TREX sayacı yanında karşılaştırma için durur.</figcaption>
+    </figure>
+
+    <figure class="cihaz tel" id="ilk-parca">
+      <div class="cerceve"><div class="ekran">
+        <div class="durum-cubugu"><span>09:07</span><span>5G 82%</span></div>
+        <div class="e-bas"><h2>İlk parça onayı</h2><span class="soluk">CNC-05</span></div>
+        <div class="e-govde">
+          <div class="t-kart">
+            <div style="font-weight:600">İE-2026-1180, Sensör tutucu</div>
+            <div class="soluk" style="font-size:14px">81.97701.0133, MAN, 800 adet</div>
+          </div>
+          <div class="uyari" style="padding:14px"><div><strong>Seri üretim kilitli</strong><span class="soluk" style="font-size:14px">Onay gelene kadar form adet almaz.</span></div></div>
+          <ol class="rota tek" style="gap:6px">
+            <li class="tamam"><b>Ayar bitti</b><span class="soluk">08:31, 3 deneme parçası</span></li>
+            <li class="simdi"><b>Kaliteye gönderildi</b><span class="soluk">09:07, Murat Kaya bekleniyor</span></li>
+          </ol>
+          <div class="t-satir"><span class="soluk">TREX sayacı</span><span class="buyuk-sayi" style="font-size:28px">3</span></div>
+        </div>
+        <div class="e-alt" style="flex-direction:column"><button class="t-dugme" type="button">Kaliteciyi çağır</button><button class="t-dugme ana" type="button">İlk parçayı gönder</button></div>
+      </div></div>
+      <figcaption><b>İlk parça onay isteği.</b> Operatör parçayı gönderir; onay gelene kadar seri üretim açılmaz.</figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<section class="cihaz-grup" aria-label="Kalite ve depo ekranları">
+  <p class="sira-bas"><b>Kalite ve depo</b>ölçüm, tolerans dışı, lot transferi, toplama</p>
+  <div class="cihaz-sira">
+
+    <figure class="cihaz" id="olcum">
+      <div class="cerceve"><div class="ekran">
+        <div class="durum-cubugu"><span>09:14</span><span>Murat Kaya</span></div>
+        <div class="e-bas"><h2>İE-2026-1180, ilk parça</h2><span class="soluk n">2 / 7</span></div>
+        <div class="e-govde" style="gap:10px">
+          <div class="kontrol-cubuk" aria-label="7 karakteristikten 1'i tamam"><i class="ok"></i><i class="su"></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="t-satir"><div><div style="font-weight:600;font-size:18px">İç çap Ø12 H7</div><div class="soluk" style="font-size:14px">pim mastar, 3 nokta</div></div>
+            <div style="text-align:right"><div class="n">12,000</div><div class="soluk n" style="font-size:14px">+0,018 / 0</div></div></div>
+          <div class="olcu-alan"><span class="soluk" style="font-size:13px">Ölçülen, mm</span><div class="dev-sayi">12,01<span class="sari">_</span></div></div>
+          <div class="tus-takimi">
+            <button type="button">7</button><button type="button">8</button><button type="button">9</button>
+            <button type="button">4</button><button type="button">5</button><button type="button">6</button>
+            <button type="button">1</button><button type="button">2</button><button type="button">3</button>
+            <button type="button">,</button><button type="button">0</button><button type="button" class="sil">Sil</button>
+          </div>
+        </div>
+        <div class="e-alt"><button class="t-dugme" type="button" style="flex:.6">Geri</button><button class="t-dugme ana" type="button">Kaydet, sonraki</button></div>
+      </div></div>
+      <figcaption><b>Ölçüm girişi.</b> Karakteristik sırayla gelir; nominal ve tolerans üstte, büyük tuş takımıyla rakam girilir.</figcaption>
+    </figure>
+
+    <figure class="cihaz" id="tolerans">
+      <div class="cerceve"><div class="ekran">
+        <div class="durum-cubugu"><span>09:15</span><span>Murat Kaya</span></div>
+        <div class="e-bas"><h2>İE-2026-1180, ilk parça</h2><span class="soluk n">2 / 7</span></div>
+        <div class="e-govde">
+          <div class="kontrol-cubuk"><i class="ok"></i><i class="no"></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div style="font-weight:600;font-size:18px">İç çap Ø12 H7</div>
+          <div class="olcu-alan hata"><span class="kirmizi" style="font-size:13px;font-weight:600">Tolerans dışı</span><div class="dev-sayi kirmizi">12,024</div></div>
+          <div class="t-kart">
+            <div class="t-satir"><span class="soluk">Üst sınır</span><span class="n">12,018</span></div>
+            <div class="t-satir" style="margin-top:6px"><span class="soluk">Fark</span><span class="n kirmizi">+0,006</span></div>
+          </div>
+          <p class="soluk" style="font-size:14px">Seri üretim kilidi açılmaz. Ne yapılsın?</p>
+        </div>
+        <div class="e-alt" style="flex-direction:column">
+          <button class="t-dugme" type="button">Tekrar ölç</button>
+          <button class="t-dugme" type="button">Ustaya bildir</button>
+          <button class="t-dugme kirmizi" type="button">Uygunsuzluk aç</button>
+        </div>
+      </div></div>
+      <figcaption><b>Tolerans dışı uyarısı.</b> Sınır, fark ve sonraki adım tek ekranda; uygunsuzluk kaydı buradan açılır.</figcaption>
+    </figure>
+
+    <figure class="cihaz tel" id="transfer">
+      <div class="cerceve"><div class="ekran">
+        <div class="durum-cubugu"><span>10:20</span><span>5G 64%</span></div>
+        <div class="e-bas"><h2>Lot taşı</h2><span class="soluk">Emre Demir</span></div>
+        <div class="e-govde">
+          <div class="t-kart secili"><span class="soluk" style="font-size:13px">Okutulan lot</span><div class="makine-ad" style="font-size:22px">L-2612-0041-A</div><div class="soluk" style="font-size:14px">Bağlantı burcu, final kontrol onaylı</div></div>
+          <div class="t-kart"><span class="soluk" style="font-size:13px">Kaynak</span><div style="font-weight:600;font-size:18px">Kalite Kontrol, KK-A</div></div>
+          <div class="ok-yon" aria-hidden="true">↓</div>
+          <div class="t-kart"><span class="soluk" style="font-size:13px">Hedef</span><div style="font-weight:600;font-size:18px">Merkez Depo, MD-C-12</div></div>
+          <div>
+            <div class="soluk" style="font-size:13px;margin-bottom:6px">Miktar, adet</div>
+            <div class="adim-sayac"><button type="button" aria-label="Azalt">−</button><output class="buyuk-sayi" style="font-size:32px">2.000</output><button type="button" aria-label="Artır">+</button></div>
+          </div>
+        </div>
+        <div class="e-alt" style="flex-direction:column"><button class="t-dugme" type="button">Rafı okut</button><button class="t-dugme ana" type="button">2.000 adedi taşı</button></div>
+      </div></div>
+      <figcaption><b>Depo lot transferi.</b> Lot ve raf barkodla okunur; bölünen miktar yeni alt lot olarak izini korur.</figcaption>
+    </figure>
+
+    <figure class="cihaz tel" id="toplama">
+      <div class="cerceve"><div class="ekran">
+        <div class="durum-cubugu"><span>13:40</span><span>5G 58%</span></div>
+        <div class="e-bas"><h2>Toplama</h2><span class="soluk n">2 / 4 lot</span></div>
+        <div class="e-govde" style="gap:8px">
+          <div class="soluk" style="font-size:14px">KSN-IRS-2026-03418, Mercedes, 5.400 ad</div>
+          <ul class="satirlar toplama">
+            <li><div class="sol"><span class="kod">L-2611-0388</span><span class="parca">Bağlantı burcu, MD-C-11</span></div><div class="sag t-satir"><span class="n">400</span><span class="onay-kutu dolu">✓</span></div></li>
+            <li><div class="sol"><span class="kod">L-2612-0041-A</span><span class="parca">Bağlantı burcu, MD-C-12</span></div><div class="sag t-satir"><span class="n">2.000</span><span class="onay-kutu dolu">✓</span></div></li>
+            <li style="background:var(--sari-zemin);margin:0 -16px;padding:11px 16px"><div class="sol"><span class="kod sari">L-2612-0012-S</span><span class="parca">Mesafe pimi, MD-D-03</span></div><div class="sag t-satir"><span class="n">1.960</span><span class="onay-kutu"></span></div></li>
+            <li><div class="sol"><span class="kod">L-2612-0027</span><span class="parca">Hava valfi gövdesi, MD-B-07</span></div><div class="sag t-satir"><span class="n">1.040</span><span class="onay-kutu"></span></div></li>
+          </ul>
+          <p class="soluk" style="font-size:13px">Sıra önce üretilen önce gider kuralına göre; başka lot okutulursa uyarı verir.</p>
+        </div>
+        <div class="e-alt"><button class="t-dugme ana" type="button">Barkod okut</button></div>
+      </div></div>
+      <figcaption><b>Sevkiyat toplama listesi.</b> Raf sırasına göre lotlar; okutulan satır yeşil kutuyla kapanır.</figcaption>
+    </figure>
+
+  </div>
+</section>
+
+</main>
+<footer class="alt-bilgi">Ön tasarım · örnek veri · Webizmo</footer>
+<nav class="sekme-cubugu" aria-label="Tablet menüsü"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Ana ekran</a><a href="stok.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>Stok</a><a class="eylem" href="#olcum">Ölçüm gir</a><a href="asistan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Asistan</a><a href="mobil.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M10 18h4"/></svg>Atölye</a></nav>
+<details class="ekranlar"><summary>Ekranlar</summary><nav aria-label="Tüm ekranlar"><a href="index.html">Ana ekran</a><a href="siparisler.html">Portal siparişleri</a><a href="planlama.html">Planlama</a><a href="is-emri.html">İş emri</a><a href="stok.html">Stok ve depo</a><a href="fason.html">Fason ve satın alma</a><a href="kalite.html">Kalite</a><a href="sevkiyat.html">Sevkiyat</a><a href="asistan.html">Şirket asistanı</a><a href="mobil.html" aria-current="page">Atölye ekranları</a><hr><a href="../index.html">Rehbere dön</a></nav></details>
+<script>
+(function () {
+  var k = document.querySelector('.akis-kutu'), a = k && k.querySelector('.adim[aria-current]');
+  if (a && k.scrollWidth > k.clientWidth) k.scrollLeft = a.offsetLeft - (k.clientWidth - a.offsetWidth) / 2;
+})();
+</script>
+</body>
+</html>
